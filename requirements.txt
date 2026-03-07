@@ -1,0 +1,14 @@
+# Fine-tuning
+torch>=2.0
+transformers>=4.40
+peft>=0.10
+datasets>=2.19
+scikit-learn>=1.4
+accelerate>=0.30
+numpy>=1.26
+wandb>=0.16
+
+# MCP Service
+flask>=3.0
+yfinance>=0.2.30
+mcp[cli]>=1.6.0

@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.pyc
+*.egg-info/
+
+# Model checkpoints (large files)
+fine_tuning/model/checkpoints/
+
+# Cache
+mcp_service/cache/
+demo/cache/
+
+# Wandb
+wandb/
+
+# Task specs
+task/
+
+# LaTeX build artifacts
+*.aux
+*.log
+*.nav
+*.out
+*.snm
+*.toc
+*.vrb
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+
+# OS
+.DS_Store
