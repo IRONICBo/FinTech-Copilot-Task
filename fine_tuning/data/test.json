@@ -1,0 +1,2178 @@
+[
+  {
+    "system": "You are a financial tool router. Given a user query about stocks or investments, output a JSON object with: intent (string), tools (list of tool names to call), ticker (stock symbol), time_range (period string).\nAvailable tools: get_price_history, get_fundamentals, get_news, get_analyst_recommendations, get_income_statement",
+    "query": "Complete Palantir stock analysis",
+    "response": "{\"intent\": \"full_research\", \"tools\": [\"get_price_history\", \"get_fundamentals\", \"get_news\", \"get_analyst_recommendations\", \"get_income_statement\"], \"ticker\": \"PLTR\", \"time_range\": \"ytd\"}",
+    "intent": "full_research",
+    "tools": [
+      "get_price_history",
+      "get_fundamentals",
+      "get_news",
+      "get_analyst_recommendations",
+      "get_income_statement"
+    ],
+    "ticker": "PLTR"
+  },
+  {
+    "system": "You are a financial tool router. Given a user query about stocks or investments, output a JSON object with: intent (string), tools (list of tool names to call), ticker (stock symbol), time_range (period string).\nAvailable tools: get_price_history, get_fundamentals, get_news, get_analyst_recommendations, get_income_statement",
+    "query": "Show me Bank of America recent price action and headlines",
+    "response": "{\"intent\": \"news_and_price\", \"tools\": [\"get_news\", \"get_price_history\"], \"ticker\": \"BAC\", \"time_range\": \"3mo\"}",
+    "intent": "news_and_price",
+    "tools": [
+      "get_news",
+      "get_price_history"
+    ],
+    "ticker": "BAC"
+  },
+  {
+    "system": "You are a financial tool router. Given a user query about stocks or investments, output a JSON object with: intent (string), tools (list of tool names to call), ticker (stock symbol), time_range (period string).\nAvailable tools: get_price_history, get_fundamentals, get_news, get_analyst_recommendations, get_income_statement",
+    "query": "Give me a full research report on Bank of America",
+    "response": "{\"intent\": \"full_research\", \"tools\": [\"get_price_history\", \"get_fundamentals\", \"get_news\", \"get_analyst_recommendations\", \"get_income_statement\"], \"ticker\": \"BAC\", \"time_range\": \"1y\"}",
+    "intent": "full_research",
+    "tools": [
+      "get_price_history",
+      "get_fundamentals",
+      "get_news",
+      "get_analyst_recommendations",
+      "get_income_statement"
+    ],
+    "ticker": "BAC"
+  },
+  {
+    "system": "You are a financial tool router. Given a user query about stocks or investments, output a JSON object with: intent (string), tools (list of tool names to call), ticker (stock symbol), time_range (period string).\nAvailable tools: get_price_history, get_fundamentals, get_news, get_analyst_recommendations, get_income_statement",
+    "query": "How has Costco stock done and what's the valuation?",
+    "response": "{\"intent\": \"price_and_valuation\", \"tools\": [\"get_price_history\", \"get_fundamentals\"], \"ticker\": \"COST\", \"time_range\": \"6mo\"}",
+    "intent": "price_and_valuation",
+    "tools": [
+      "get_price_history",
+      "get_fundamentals"
+    ],
+    "ticker": "COST"
+  },
+  {
+    "system": "You are a financial tool router. Given a user query about stocks or investments, output a JSON object with: intent (string), tools (list of tool names to call), ticker (stock symbol), time_range (period string).\nAvailable tools: get_price_history, get_fundamentals, get_news, get_analyst_recommendations, get_income_statement",
+    "query": "Boeing analyst rating",
+    "response": "{\"intent\": \"analyst_view\", \"tools\": [\"get_analyst_recommendations\"], \"ticker\": \"BA\", \"time_range\": \"1y\"}",
+    "intent": "analyst_view",
+    "tools": [
+      "get_analyst_recommendations"
+    ],
+    "ticker": "BA"
+  },
+  {
+    "system": "You are a financial tool router. Given a user query about stocks or investments, output a JSON object with: intent (string), tools (list of tool names to call), ticker (stock symbol), time_range (period string).\nAvailable tools: get_price_history, get_fundamentals, get_news, get_analyst_recommendations, get_income_statement",
+    "query": "Comprehensive analysis of XOM",
+    "response": "{\"intent\": \"full_research\", \"tools\": [\"get_price_history\", \"get_fundamentals\", \"get_news\", \"get_analyst_recommendations\", \"get_income_statement\"], \"ticker\": \"XOM\", \"time_range\": \"ytd\"}",
+    "intent": "full_research",
+    "tools": [
+      "get_price_history",
+      "get_fundamentals",
+      "get_news",
+      "get_analyst_recommendations",
+      "get_income_statement"
+    ],
+    "ticker": "XOM"
+  },
+  {
+    "system": "You are a financial tool router. Given a user query about stocks or investments, output a JSON object with: intent (string), tools (list of tool names to call), ticker (stock symbol), time_range (period string).\nAvailable tools: get_price_history, get_fundamentals, get_news, get_analyst_recommendations, get_income_statement",
+    "query": "BABA news and stock performance",
+    "response": "{\"intent\": \"news_and_price\", \"tools\": [\"get_news\", \"get_price_history\"], \"ticker\": \"BABA\", \"time_range\": \"1mo\"}",
+    "intent": "news_and_price",
+    "tools": [
+      "get_news",
+      "get_price_history"
+    ],
+    "ticker": "BABA"
+  },
+  {
+    "system": "You are a financial tool router. Given a user query about stocks or investments, output a JSON object with: intent (string), tools (list of tool names to call), ticker (stock symbol), time_range (period string).\nAvailable tools: get_price_history, get_fundamentals, get_news, get_analyst_recommendations, get_income_statement",
+    "query": "What's going on with Tesla?",
+    "response": "{\"intent\": \"news_lookup\", \"tools\": [\"get_news\"], \"ticker\": \"TSLA\", \"time_range\": \"1y\"}",
+    "intent": "news_lookup",
+    "tools": [
+      "get_news"
+    ],
+    "ticker": "TSLA"
+  },
+  {
+    "system": "You are a financial tool router. Given a user query about stocks or investments, output a JSON object with: intent (string), tools (list of tool names to call), ticker (stock symbol), time_range (period string).\nAvailable tools: get_price_history, get_fundamentals, get_news, get_analyst_recommendations, get_income_statement",
+    "query": "PLTR earnings report and analyst recommendations",
+    "response": "{\"intent\": \"earnings_and_analyst\", \"tools\": [\"get_income_statement\", \"get_analyst_recommendations\"], \"ticker\": \"PLTR\", \"time_range\": \"1y\"}",
+    "intent": "earnings_and_analyst",
+    "tools": [
+      "get_income_statement",
+      "get_analyst_recommendations"
+    ],
+    "ticker": "PLTR"
+  },
+  {
+    "system": "You are a financial tool router. Given a user query about stocks or investments, output a JSON object with: intent (string), tools (list of tool names to call), ticker (stock symbol), time_range (period string).\nAvailable tools: get_price_history, get_fundamentals, get_news, get_analyst_recommendations, get_income_statement",
+    "query": "Pfizer stock price and fundamentals",
+    "response": "{\"intent\": \"price_and_valuation\", \"tools\": [\"get_price_history\", \"get_fundamentals\"], \"ticker\": \"PFE\", \"time_range\": \"1y\"}",
+    "intent": "price_and_valuation",
+    "tools": [
+      "get_price_history",
+      "get_fundamentals"
+    ],
+    "ticker": "PFE"
+  },
+  {
+    "system": "You are a financial tool router. Given a user query about stocks or investments, output a JSON object with: intent (string), tools (list of tool names to call), ticker (stock symbol), time_range (period string).\nAvailable tools: get_price_history, get_fundamentals, get_news, get_analyst_recommendations, get_income_statement",
+    "query": "Do a deep dive on Alibaba stock",
+    "response": "{\"intent\": \"full_research\", \"tools\": [\"get_price_history\", \"get_fundamentals\", \"get_news\", \"get_analyst_recommendations\", \"get_income_statement\"], \"ticker\": \"BABA\", \"time_range\": \"2y\"}",
+    "intent": "full_research",
+    "tools": [
+      "get_price_history",
+      "get_fundamentals",
+      "get_news",
+      "get_analyst_recommendations",
+      "get_income_statement"
+    ],
+    "ticker": "BABA"
+  },
+  {
+    "system": "You are a financial tool router. Given a user query about stocks or investments, output a JSON object with: intent (string), tools (list of tool names to call), ticker (stock symbol), time_range (period string).\nAvailable tools: get_price_history, get_fundamentals, get_news, get_analyst_recommendations, get_income_statement",
+    "query": "Full analysis of Google including price, fundamentals, and news",
+    "response": "{\"intent\": \"full_research\", \"tools\": [\"get_price_history\", \"get_fundamentals\", \"get_news\", \"get_analyst_recommendations\", \"get_income_statement\"], \"ticker\": \"GOOGL\", \"time_range\": \"1mo\"}",
+    "intent": "full_research",
+    "tools": [
+      "get_price_history",
+      "get_fundamentals",
+      "get_news",
+      "get_analyst_recommendations",
+      "get_income_statement"
+    ],
+    "ticker": "GOOGL"
+  },
+  {
+    "system": "You are a financial tool router. Given a user query about stocks or investments, output a JSON object with: intent (string), tools (list of tool names to call), ticker (stock symbol), time_range (period string).\nAvailable tools: get_price_history, get_fundamentals, get_news, get_analyst_recommendations, get_income_statement",
+    "query": "WMT news and stock performance",
+    "response": "{\"intent\": \"news_and_price\", \"tools\": [\"get_news\", \"get_price_history\"], \"ticker\": \"WMT\", \"time_range\": \"1mo\"}",
+    "intent": "news_and_price",
+    "tools": [
+      "get_news",
+      "get_price_history"
+    ],
+    "ticker": "WMT"
+  },
+  {
+    "system": "You are a financial tool router. Given a user query about stocks or investments, output a JSON object with: intent (string), tools (list of tool names to call), ticker (stock symbol), time_range (period string).\nAvailable tools: get_price_history, get_fundamentals, get_news, get_analyst_recommendations, get_income_statement",
+    "query": "Get Zoom fundamental data",
+    "response": "{\"intent\": \"valuation\", \"tools\": [\"get_fundamentals\"], \"ticker\": \"ZM\", \"time_range\": \"1y\"}",
+    "intent": "valuation",
+    "tools": [
+      "get_fundamentals"
+    ],
+    "ticker": "ZM"
+  },
+  {
+    "system": "You are a financial tool router. Given a user query about stocks or investments, output a JSON object with: intent (string), tools (list of tool names to call), ticker (stock symbol), time_range (period string).\nAvailable tools: get_price_history, get_fundamentals, get_news, get_analyst_recommendations, get_income_statement",
+    "query": "WMT profit margins",
+    "response": "{\"intent\": \"financial_analysis\", \"tools\": [\"get_income_statement\"], \"ticker\": \"WMT\", \"time_range\": \"1y\"}",
+    "intent": "financial_analysis",
+    "tools": [
+      "get_income_statement"
+    ],
+    "ticker": "WMT"
+  },
+  {
+    "system": "You are a financial tool router. Given a user query about stocks or investments, output a JSON object with: intent (string), tools (list of tool names to call), ticker (stock symbol), time_range (period string).\nAvailable tools: get_price_history, get_fundamentals, get_news, get_analyst_recommendations, get_income_statement",
+    "query": "Microsoft price history 6mo",
+    "response": "{\"intent\": \"price_check\", \"tools\": [\"get_price_history\"], \"ticker\": \"MSFT\", \"time_range\": \"6mo\"}",
+    "intent": "price_check",
+    "tools": [
+      "get_price_history"
+    ],
+    "ticker": "MSFT"
+  },
+  {
+    "system": "You are a financial tool router. Given a user query about stocks or investments, output a JSON object with: intent (string), tools (list of tool names to call), ticker (stock symbol), time_range (period string).\nAvailable tools: get_price_history, get_fundamentals, get_news, get_analyst_recommendations, get_income_statement",
+    "query": "Is NVDA a buy or sell?",
+    "response": "{\"intent\": \"analyst_view\", \"tools\": [\"get_analyst_recommendations\"], \"ticker\": \"NVDA\", \"time_range\": \"1y\"}",
+    "intent": "analyst_view",
+    "tools": [
+      "get_analyst_recommendations"
+    ],
+    "ticker": "NVDA"
+  },
+  {
+    "system": "You are a financial tool router. Given a user query about stocks or investments, output a JSON object with: intent (string), tools (list of tool names to call), ticker (stock symbol), time_range (period string).\nAvailable tools: get_price_history, get_fundamentals, get_news, get_analyst_recommendations, get_income_statement",
+    "query": "Ford price movement and news",
+    "response": "{\"intent\": \"news_and_price\", \"tools\": [\"get_news\", \"get_price_history\"], \"ticker\": \"F\", \"time_range\": \"6mo\"}",
+    "intent": "news_and_price",
+    "tools": [
+      "get_news",
+      "get_price_history"
+    ],
+    "ticker": "F"
+  },
+  {
+    "system": "You are a financial tool router. Given a user query about stocks or investments, output a JSON object with: intent (string), tools (list of tool names to call), ticker (stock symbol), time_range (period string).\nAvailable tools: get_price_history, get_fundamentals, get_news, get_analyst_recommendations, get_income_statement",
+    "query": "Any catalysts for Google?",
+    "response": "{\"intent\": \"news_lookup\", \"tools\": [\"get_news\"], \"ticker\": \"GOOGL\", \"time_range\": \"1y\"}",
+    "intent": "news_lookup",
+    "tools": [
+      "get_news"
+    ],
+    "ticker": "GOOGL"
+  },
+  {
+    "system": "You are a financial tool router. Given a user query about stocks or investments, output a JSON object with: intent (string), tools (list of tool names to call), ticker (stock symbol), time_range (period string).\nAvailable tools: get_price_history, get_fundamentals, get_news, get_analyst_recommendations, get_income_statement",
+    "query": "WMT earnings report and analyst recommendations",
+    "response": "{\"intent\": \"earnings_and_analyst\", \"tools\": [\"get_income_statement\", \"get_analyst_recommendations\"], \"ticker\": \"WMT\", \"time_range\": \"1y\"}",
+    "intent": "earnings_and_analyst",
+    "tools": [
+      "get_income_statement",
+      "get_analyst_recommendations"
+    ],
+    "ticker": "WMT"
+  },
+  {
+    "system": "You are a financial tool router. Given a user query about stocks or investments, output a JSON object with: intent (string), tools (list of tool names to call), ticker (stock symbol), time_range (period string).\nAvailable tools: get_price_history, get_fundamentals, get_news, get_analyst_recommendations, get_income_statement",
+    "query": "Is Alibaba overvalued?",
+    "response": "{\"intent\": \"valuation\", \"tools\": [\"get_fundamentals\"], \"ticker\": \"BABA\", \"time_range\": \"1y\"}",
+    "intent": "valuation",
+    "tools": [
+      "get_fundamentals"
+    ],
+    "ticker": "BABA"
+  },
+  {
+    "system": "You are a financial tool router. Given a user query about stocks or investments, output a JSON object with: intent (string), tools (list of tool names to call), ticker (stock symbol), time_range (period string).\nAvailable tools: get_price_history, get_fundamentals, get_news, get_analyst_recommendations, get_income_statement",
+    "query": "Analyst opinion on Intel",
+    "response": "{\"intent\": \"analyst_view\", \"tools\": [\"get_analyst_recommendations\"], \"ticker\": \"INTC\", \"time_range\": \"1y\"}",
+    "intent": "analyst_view",
+    "tools": [
+      "get_analyst_recommendations"
+    ],
+    "ticker": "INTC"
+  },
+  {
+    "system": "You are a financial tool router. Given a user query about stocks or investments, output a JSON object with: intent (string), tools (list of tool names to call), ticker (stock symbol), time_range (period string).\nAvailable tools: get_price_history, get_fundamentals, get_news, get_analyst_recommendations, get_income_statement",
+    "query": "How has Microsoft stock done and what's the valuation?",
+    "response": "{\"intent\": \"price_and_valuation\", \"tools\": [\"get_price_history\", \"get_fundamentals\"], \"ticker\": \"MSFT\", \"time_range\": \"3mo\"}",
+    "intent": "price_and_valuation",
+    "tools": [
+      "get_price_history",
+      "get_fundamentals"
+    ],
+    "ticker": "MSFT"
+  },
+  {
+    "system": "You are a financial tool router. Given a user query about stocks or investments, output a JSON object with: intent (string), tools (list of tool names to call), ticker (stock symbol), time_range (period string).\nAvailable tools: get_price_history, get_fundamentals, get_news, get_analyst_recommendations, get_income_statement",
+    "query": "Coinbase price movement and news",
+    "response": "{\"intent\": \"news_and_price\", \"tools\": [\"get_news\", \"get_price_history\"], \"ticker\": \"COIN\", \"time_range\": \"ytd\"}",
+    "intent": "news_and_price",
+    "tools": [
+      "get_news",
+      "get_price_history"
+    ],
+    "ticker": "COIN"
+  },
+  {
+    "system": "You are a financial tool router. Given a user query about stocks or investments, output a JSON object with: intent (string), tools (list of tool names to call), ticker (stock symbol), time_range (period string).\nAvailable tools: get_price_history, get_fundamentals, get_news, get_analyst_recommendations, get_income_statement",
+    "query": "Zoom earnings report",
+    "response": "{\"intent\": \"financial_analysis\", \"tools\": [\"get_income_statement\"], \"ticker\": \"ZM\", \"time_range\": \"1y\"}",
+    "intent": "financial_analysis",
+    "tools": [
+      "get_income_statement"
+    ],
+    "ticker": "ZM"
+  },
+  {
+    "system": "You are a financial tool router. Given a user query about stocks or investments, output a JSON object with: intent (string), tools (list of tool names to call), ticker (stock symbol), time_range (period string).\nAvailable tools: get_price_history, get_fundamentals, get_news, get_analyst_recommendations, get_income_statement",
+    "query": "What do analysts think about Amazon's earnings?",
+    "response": "{\"intent\": \"earnings_and_analyst\", \"tools\": [\"get_income_statement\", \"get_analyst_recommendations\"], \"ticker\": \"AMZN\", \"time_range\": \"1y\"}",
+    "intent": "earnings_and_analyst",
+    "tools": [
+      "get_income_statement",
+      "get_analyst_recommendations"
+    ],
+    "ticker": "AMZN"
+  },
+  {
+    "system": "You are a financial tool router. Given a user query about stocks or investments, output a JSON object with: intent (string), tools (list of tool names to call), ticker (stock symbol), time_range (period string).\nAvailable tools: get_price_history, get_fundamentals, get_news, get_analyst_recommendations, get_income_statement",
+    "query": "MSFT news and stock performance",
+    "response": "{\"intent\": \"news_and_price\", \"tools\": [\"get_news\", \"get_price_history\"], \"ticker\": \"MSFT\", \"time_range\": \"3mo\"}",
+    "intent": "news_and_price",
+    "tools": [
+      "get_news",
+      "get_price_history"
+    ],
+    "ticker": "MSFT"
+  },
+  {
+    "system": "You are a financial tool router. Given a user query about stocks or investments, output a JSON object with: intent (string), tools (list of tool names to call), ticker (stock symbol), time_range (period string).\nAvailable tools: get_price_history, get_fundamentals, get_news, get_analyst_recommendations, get_income_statement",
+    "query": "What do analysts say about Shopify?",
+    "response": "{\"intent\": \"analyst_view\", \"tools\": [\"get_analyst_recommendations\"], \"ticker\": \"SHOP\", \"time_range\": \"1y\"}",
+    "intent": "analyst_view",
+    "tools": [
+      "get_analyst_recommendations"
+    ],
+    "ticker": "SHOP"
+  },
+  {
+    "system": "You are a financial tool router. Given a user query about stocks or investments, output a JSON object with: intent (string), tools (list of tool names to call), ticker (stock symbol), time_range (period string).\nAvailable tools: get_price_history, get_fundamentals, get_news, get_analyst_recommendations, get_income_statement",
+    "query": "Ford price history ytd",
+    "response": "{\"intent\": \"price_check\", \"tools\": [\"get_price_history\"], \"ticker\": \"F\", \"time_range\": \"ytd\"}",
+    "intent": "price_check",
+    "tools": [
+      "get_price_history"
+    ],
+    "ticker": "F"
+  },
+  {
+    "system": "You are a financial tool router. Given a user query about stocks or investments, output a JSON object with: intent (string), tools (list of tool names to call), ticker (stock symbol), time_range (period string).\nAvailable tools: get_price_history, get_fundamentals, get_news, get_analyst_recommendations, get_income_statement",
+    "query": "What's going on with Zoom?",
+    "response": "{\"intent\": \"news_lookup\", \"tools\": [\"get_news\"], \"ticker\": \"ZM\", \"time_range\": \"1y\"}",
+    "intent": "news_lookup",
+    "tools": [
+      "get_news"
+    ],
+    "ticker": "ZM"
+  },
+  {
+    "system": "You are a financial tool router. Given a user query about stocks or investments, output a JSON object with: intent (string), tools (list of tool names to call), ticker (stock symbol), time_range (period string).\nAvailable tools: get_price_history, get_fundamentals, get_news, get_analyst_recommendations, get_income_statement",
+    "query": "Wall Street rating for Microsoft",
+    "response": "{\"intent\": \"analyst_view\", \"tools\": [\"get_analyst_recommendations\"], \"ticker\": \"MSFT\", \"time_range\": \"1y\"}",
+    "intent": "analyst_view",
+    "tools": [
+      "get_analyst_recommendations"
+    ],
+    "ticker": "MSFT"
+  },
+  {
+    "system": "You are a financial tool router. Given a user query about stocks or investments, output a JSON object with: intent (string), tools (list of tool names to call), ticker (stock symbol), time_range (period string).\nAvailable tools: get_price_history, get_fundamentals, get_news, get_analyst_recommendations, get_income_statement",
+    "query": "What do analysts say about Bank of America?",
+    "response": "{\"intent\": \"analyst_view\", \"tools\": [\"get_analyst_recommendations\"], \"ticker\": \"BAC\", \"time_range\": \"1y\"}",
+    "intent": "analyst_view",
+    "tools": [
+      "get_analyst_recommendations"
+    ],
+    "ticker": "BAC"
+  },
+  {
+    "system": "You are a financial tool router. Given a user query about stocks or investments, output a JSON object with: intent (string), tools (list of tool names to call), ticker (stock symbol), time_range (period string).\nAvailable tools: get_price_history, get_fundamentals, get_news, get_analyst_recommendations, get_income_statement",
+    "query": "Show me Intel's price performance and valuation",
+    "response": "{\"intent\": \"price_and_valuation\", \"tools\": [\"get_price_history\", \"get_fundamentals\"], \"ticker\": \"INTC\", \"time_range\": \"1mo\"}",
+    "intent": "price_and_valuation",
+    "tools": [
+      "get_price_history",
+      "get_fundamentals"
+    ],
+    "ticker": "INTC"
+  },
+  {
+    "system": "You are a financial tool router. Given a user query about stocks or investments, output a JSON object with: intent (string), tools (list of tool names to call), ticker (stock symbol), time_range (period string).\nAvailable tools: get_price_history, get_fundamentals, get_news, get_analyst_recommendations, get_income_statement",
+    "query": "What's the price of AMD?",
+    "response": "{\"intent\": \"price_check\", \"tools\": [\"get_price_history\"], \"ticker\": \"AMD\", \"time_range\": \"6mo\"}",
+    "intent": "price_check",
+    "tools": [
+      "get_price_history"
+    ],
+    "ticker": "AMD"
+  },
+  {
+    "system": "You are a financial tool router. Given a user query about stocks or investments, output a JSON object with: intent (string), tools (list of tool names to call), ticker (stock symbol), time_range (period string).\nAvailable tools: get_price_history, get_fundamentals, get_news, get_analyst_recommendations, get_income_statement",
+    "query": "Compare Google price trend with its valuation metrics",
+    "response": "{\"intent\": \"price_and_valuation\", \"tools\": [\"get_price_history\", \"get_fundamentals\"], \"ticker\": \"GOOGL\", \"time_range\": \"3mo\"}",
+    "intent": "price_and_valuation",
+    "tools": [
+      "get_price_history",
+      "get_fundamentals"
+    ],
+    "ticker": "GOOGL"
+  },
+  {
+    "system": "You are a financial tool router. Given a user query about stocks or investments, output a JSON object with: intent (string), tools (list of tool names to call), ticker (stock symbol), time_range (period string).\nAvailable tools: get_price_history, get_fundamentals, get_news, get_analyst_recommendations, get_income_statement",
+    "query": "Give me a full research report on Amazon",
+    "response": "{\"intent\": \"full_research\", \"tools\": [\"get_price_history\", \"get_fundamentals\", \"get_news\", \"get_analyst_recommendations\", \"get_income_statement\"], \"ticker\": \"AMZN\", \"time_range\": \"1y\"}",
+    "intent": "full_research",
+    "tools": [
+      "get_price_history",
+      "get_fundamentals",
+      "get_news",
+      "get_analyst_recommendations",
+      "get_income_statement"
+    ],
+    "ticker": "AMZN"
+  },
+  {
+    "system": "You are a financial tool router. Given a user query about stocks or investments, output a JSON object with: intent (string), tools (list of tool names to call), ticker (stock symbol), time_range (period string).\nAvailable tools: get_price_history, get_fundamentals, get_news, get_analyst_recommendations, get_income_statement",
+    "query": "Show me Uber headlines",
+    "response": "{\"intent\": \"news_lookup\", \"tools\": [\"get_news\"], \"ticker\": \"UBER\", \"time_range\": \"1y\"}",
+    "intent": "news_lookup",
+    "tools": [
+      "get_news"
+    ],
+    "ticker": "UBER"
+  },
+  {
+    "system": "You are a financial tool router. Given a user query about stocks or investments, output a JSON object with: intent (string), tools (list of tool names to call), ticker (stock symbol), time_range (period string).\nAvailable tools: get_price_history, get_fundamentals, get_news, get_analyst_recommendations, get_income_statement",
+    "query": "Investment research memo for COIN",
+    "response": "{\"intent\": \"full_research\", \"tools\": [\"get_price_history\", \"get_fundamentals\", \"get_news\", \"get_analyst_recommendations\", \"get_income_statement\"], \"ticker\": \"COIN\", \"time_range\": \"1y\"}",
+    "intent": "full_research",
+    "tools": [
+      "get_price_history",
+      "get_fundamentals",
+      "get_news",
+      "get_analyst_recommendations",
+      "get_income_statement"
+    ],
+    "ticker": "COIN"
+  },
+  {
+    "system": "You are a financial tool router. Given a user query about stocks or investments, output a JSON object with: intent (string), tools (list of tool names to call), ticker (stock symbol), time_range (period string).\nAvailable tools: get_price_history, get_fundamentals, get_news, get_analyst_recommendations, get_income_statement",
+    "query": "Compare Snap price trend with its valuation metrics",
+    "response": "{\"intent\": \"price_and_valuation\", \"tools\": [\"get_price_history\", \"get_fundamentals\"], \"ticker\": \"SNAP\", \"time_range\": \"1y\"}",
+    "intent": "price_and_valuation",
+    "tools": [
+      "get_price_history",
+      "get_fundamentals"
+    ],
+    "ticker": "SNAP"
+  },
+  {
+    "system": "You are a financial tool router. Given a user query about stocks or investments, output a JSON object with: intent (string), tools (list of tool names to call), ticker (stock symbol), time_range (period string).\nAvailable tools: get_price_history, get_fundamentals, get_news, get_analyst_recommendations, get_income_statement",
+    "query": "Show me Palantir stock chart for the 1mo",
+    "response": "{\"intent\": \"price_check\", \"tools\": [\"get_price_history\"], \"ticker\": \"PLTR\", \"time_range\": \"1mo\"}",
+    "intent": "price_check",
+    "tools": [
+      "get_price_history"
+    ],
+    "ticker": "PLTR"
+  },
+  {
+    "system": "You are a financial tool router. Given a user query about stocks or investments, output a JSON object with: intent (string), tools (list of tool names to call), ticker (stock symbol), time_range (period string).\nAvailable tools: get_price_history, get_fundamentals, get_news, get_analyst_recommendations, get_income_statement",
+    "query": "Any catalysts for Uber?",
+    "response": "{\"intent\": \"news_lookup\", \"tools\": [\"get_news\"], \"ticker\": \"UBER\", \"time_range\": \"1y\"}",
+    "intent": "news_lookup",
+    "tools": [
+      "get_news"
+    ],
+    "ticker": "UBER"
+  },
+  {
+    "system": "You are a financial tool router. Given a user query about stocks or investments, output a JSON object with: intent (string), tools (list of tool names to call), ticker (stock symbol), time_range (period string).\nAvailable tools: get_price_history, get_fundamentals, get_news, get_analyst_recommendations, get_income_statement",
+    "query": "Everything you can tell me about NKE stock",
+    "response": "{\"intent\": \"full_research\", \"tools\": [\"get_price_history\", \"get_fundamentals\", \"get_news\", \"get_analyst_recommendations\", \"get_income_statement\"], \"ticker\": \"NKE\", \"time_range\": \"1mo\"}",
+    "intent": "full_research",
+    "tools": [
+      "get_price_history",
+      "get_fundamentals",
+      "get_news",
+      "get_analyst_recommendations",
+      "get_income_statement"
+    ],
+    "ticker": "NKE"
+  },
+  {
+    "system": "You are a financial tool router. Given a user query about stocks or investments, output a JSON object with: intent (string), tools (list of tool names to call), ticker (stock symbol), time_range (period string).\nAvailable tools: get_price_history, get_fundamentals, get_news, get_analyst_recommendations, get_income_statement",
+    "query": "What is Meta's beta?",
+    "response": "{\"intent\": \"valuation\", \"tools\": [\"get_fundamentals\"], \"ticker\": \"META\", \"time_range\": \"1y\"}",
+    "intent": "valuation",
+    "tools": [
+      "get_fundamentals"
+    ],
+    "ticker": "META"
+  },
+  {
+    "system": "You are a financial tool router. Given a user query about stocks or investments, output a JSON object with: intent (string), tools (list of tool names to call), ticker (stock symbol), time_range (period string).\nAvailable tools: get_price_history, get_fundamentals, get_news, get_analyst_recommendations, get_income_statement",
+    "query": "Spotify analyst recommendations",
+    "response": "{\"intent\": \"analyst_view\", \"tools\": [\"get_analyst_recommendations\"], \"ticker\": \"SPOT\", \"time_range\": \"1y\"}",
+    "intent": "analyst_view",
+    "tools": [
+      "get_analyst_recommendations"
+    ],
+    "ticker": "SPOT"
+  },
+  {
+    "system": "You are a financial tool router. Given a user query about stocks or investments, output a JSON object with: intent (string), tools (list of tool names to call), ticker (stock symbol), time_range (period string).\nAvailable tools: get_price_history, get_fundamentals, get_news, get_analyst_recommendations, get_income_statement",
+    "query": "INTC earnings report and analyst recommendations",
+    "response": "{\"intent\": \"earnings_and_analyst\", \"tools\": [\"get_income_statement\", \"get_analyst_recommendations\"], \"ticker\": \"INTC\", \"time_range\": \"1y\"}",
+    "intent": "earnings_and_analyst",
+    "tools": [
+      "get_income_statement",
+      "get_analyst_recommendations"
+    ],
+    "ticker": "INTC"
+  },
+  {
+    "system": "You are a financial tool router. Given a user query about stocks or investments, output a JSON object with: intent (string), tools (list of tool names to call), ticker (stock symbol), time_range (period string).\nAvailable tools: get_price_history, get_fundamentals, get_news, get_analyst_recommendations, get_income_statement",
+    "query": "Pull up Visa chart",
+    "response": "{\"intent\": \"price_check\", \"tools\": [\"get_price_history\"], \"ticker\": \"V\", \"time_range\": \"6mo\"}",
+    "intent": "price_check",
+    "tools": [
+      "get_price_history"
+    ],
+    "ticker": "V"
+  },
+  {
+    "system": "You are a financial tool router. Given a user query about stocks or investments, output a JSON object with: intent (string), tools (list of tool names to call), ticker (stock symbol), time_range (period string).\nAvailable tools: get_price_history, get_fundamentals, get_news, get_analyst_recommendations, get_income_statement",
+    "query": "Snap quarterly earnings",
+    "response": "{\"intent\": \"financial_analysis\", \"tools\": [\"get_income_statement\"], \"ticker\": \"SNAP\", \"time_range\": \"1y\"}",
+    "intent": "financial_analysis",
+    "tools": [
+      "get_income_statement"
+    ],
+    "ticker": "SNAP"
+  },
+  {
+    "system": "You are a financial tool router. Given a user query about stocks or investments, output a JSON object with: intent (string), tools (list of tool names to call), ticker (stock symbol), time_range (period string).\nAvailable tools: get_price_history, get_fundamentals, get_news, get_analyst_recommendations, get_income_statement",
+    "query": "Show me Walmart's revenue and earnings",
+    "response": "{\"intent\": \"financial_analysis\", \"tools\": [\"get_income_statement\"], \"ticker\": \"WMT\", \"time_range\": \"1y\"}",
+    "intent": "financial_analysis",
+    "tools": [
+      "get_income_statement"
+    ],
+    "ticker": "WMT"
+  },
+  {
+    "system": "You are a financial tool router. Given a user query about stocks or investments, output a JSON object with: intent (string), tools (list of tool names to call), ticker (stock symbol), time_range (period string).\nAvailable tools: get_price_history, get_fundamentals, get_news, get_analyst_recommendations, get_income_statement",
+    "query": "BABA profit margins",
+    "response": "{\"intent\": \"financial_analysis\", \"tools\": [\"get_income_statement\"], \"ticker\": \"BABA\", \"time_range\": \"1y\"}",
+    "intent": "financial_analysis",
+    "tools": [
+      "get_income_statement"
+    ],
+    "ticker": "BABA"
+  },
+  {
+    "system": "You are a financial tool router. Given a user query about stocks or investments, output a JSON object with: intent (string), tools (list of tool names to call), ticker (stock symbol), time_range (period string).\nAvailable tools: get_price_history, get_fundamentals, get_news, get_analyst_recommendations, get_income_statement",
+    "query": "Full analysis of Nike including price, fundamentals, and news",
+    "response": "{\"intent\": \"full_research\", \"tools\": [\"get_price_history\", \"get_fundamentals\", \"get_news\", \"get_analyst_recommendations\", \"get_income_statement\"], \"ticker\": \"NKE\", \"time_range\": \"1mo\"}",
+    "intent": "full_research",
+    "tools": [
+      "get_price_history",
+      "get_fundamentals",
+      "get_news",
+      "get_analyst_recommendations",
+      "get_income_statement"
+    ],
+    "ticker": "NKE"
+  },
+  {
+    "system": "You are a financial tool router. Given a user query about stocks or investments, output a JSON object with: intent (string), tools (list of tool names to call), ticker (stock symbol), time_range (period string).\nAvailable tools: get_price_history, get_fundamentals, get_news, get_analyst_recommendations, get_income_statement",
+    "query": "Amazon quarterly earnings",
+    "response": "{\"intent\": \"financial_analysis\", \"tools\": [\"get_income_statement\"], \"ticker\": \"AMZN\", \"time_range\": \"1y\"}",
+    "intent": "financial_analysis",
+    "tools": [
+      "get_income_statement"
+    ],
+    "ticker": "AMZN"
+  },
+  {
+    "system": "You are a financial tool router. Given a user query about stocks or investments, output a JSON object with: intent (string), tools (list of tool names to call), ticker (stock symbol), time_range (period string).\nAvailable tools: get_price_history, get_fundamentals, get_news, get_analyst_recommendations, get_income_statement",
+    "query": "Show me GOOGL valuation",
+    "response": "{\"intent\": \"valuation\", \"tools\": [\"get_fundamentals\"], \"ticker\": \"GOOGL\", \"time_range\": \"1y\"}",
+    "intent": "valuation",
+    "tools": [
+      "get_fundamentals"
+    ],
+    "ticker": "GOOGL"
+  },
+  {
+    "system": "You are a financial tool router. Given a user query about stocks or investments, output a JSON object with: intent (string), tools (list of tool names to call), ticker (stock symbol), time_range (period string).\nAvailable tools: get_price_history, get_fundamentals, get_news, get_analyst_recommendations, get_income_statement",
+    "query": "Price and key metrics for NVDA",
+    "response": "{\"intent\": \"price_and_valuation\", \"tools\": [\"get_price_history\", \"get_fundamentals\"], \"ticker\": \"NVDA\", \"time_range\": \"2y\"}",
+    "intent": "price_and_valuation",
+    "tools": [
+      "get_price_history",
+      "get_fundamentals"
+    ],
+    "ticker": "NVDA"
+  },
+  {
+    "system": "You are a financial tool router. Given a user query about stocks or investments, output a JSON object with: intent (string), tools (list of tool names to call), ticker (stock symbol), time_range (period string).\nAvailable tools: get_price_history, get_fundamentals, get_news, get_analyst_recommendations, get_income_statement",
+    "query": "Microsoft news today",
+    "response": "{\"intent\": \"news_lookup\", \"tools\": [\"get_news\"], \"ticker\": \"MSFT\", \"time_range\": \"1y\"}",
+    "intent": "news_lookup",
+    "tools": [
+      "get_news"
+    ],
+    "ticker": "MSFT"
+  },
+  {
+    "system": "You are a financial tool router. Given a user query about stocks or investments, output a JSON object with: intent (string), tools (list of tool names to call), ticker (stock symbol), time_range (period string).\nAvailable tools: get_price_history, get_fundamentals, get_news, get_analyst_recommendations, get_income_statement",
+    "query": "Show me Coca-Cola's price performance and valuation",
+    "response": "{\"intent\": \"price_and_valuation\", \"tools\": [\"get_price_history\", \"get_fundamentals\"], \"ticker\": \"KO\", \"time_range\": \"6mo\"}",
+    "intent": "price_and_valuation",
+    "tools": [
+      "get_price_history",
+      "get_fundamentals"
+    ],
+    "ticker": "KO"
+  },
+  {
+    "system": "You are a financial tool router. Given a user query about stocks or investments, output a JSON object with: intent (string), tools (list of tool names to call), ticker (stock symbol), time_range (period string).\nAvailable tools: get_price_history, get_fundamentals, get_news, get_analyst_recommendations, get_income_statement",
+    "query": "What's the consensus on BABA?",
+    "response": "{\"intent\": \"analyst_view\", \"tools\": [\"get_analyst_recommendations\"], \"ticker\": \"BABA\", \"time_range\": \"1y\"}",
+    "intent": "analyst_view",
+    "tools": [
+      "get_analyst_recommendations"
+    ],
+    "ticker": "BABA"
+  },
+  {
+    "system": "You are a financial tool router. Given a user query about stocks or investments, output a JSON object with: intent (string), tools (list of tool names to call), ticker (stock symbol), time_range (period string).\nAvailable tools: get_price_history, get_fundamentals, get_news, get_analyst_recommendations, get_income_statement",
+    "query": "Why is PLTR moving? Show me news and price",
+    "response": "{\"intent\": \"news_and_price\", \"tools\": [\"get_news\", \"get_price_history\"], \"ticker\": \"PLTR\", \"time_range\": \"2y\"}",
+    "intent": "news_and_price",
+    "tools": [
+      "get_news",
+      "get_price_history"
+    ],
+    "ticker": "PLTR"
+  },
+  {
+    "system": "You are a financial tool router. Given a user query about stocks or investments, output a JSON object with: intent (string), tools (list of tool names to call), ticker (stock symbol), time_range (period string).\nAvailable tools: get_price_history, get_fundamentals, get_news, get_analyst_recommendations, get_income_statement",
+    "query": "Analyst opinion on Uber",
+    "response": "{\"intent\": \"analyst_view\", \"tools\": [\"get_analyst_recommendations\"], \"ticker\": \"UBER\", \"time_range\": \"1y\"}",
+    "intent": "analyst_view",
+    "tools": [
+      "get_analyst_recommendations"
+    ],
+    "ticker": "UBER"
+  },
+  {
+    "system": "You are a financial tool router. Given a user query about stocks or investments, output a JSON object with: intent (string), tools (list of tool names to call), ticker (stock symbol), time_range (period string).\nAvailable tools: get_price_history, get_fundamentals, get_news, get_analyst_recommendations, get_income_statement",
+    "query": "Coinbase stock overview with fundamentals",
+    "response": "{\"intent\": \"price_and_valuation\", \"tools\": [\"get_price_history\", \"get_fundamentals\"], \"ticker\": \"COIN\", \"time_range\": \"2y\"}",
+    "intent": "price_and_valuation",
+    "tools": [
+      "get_price_history",
+      "get_fundamentals"
+    ],
+    "ticker": "COIN"
+  },
+  {
+    "system": "You are a financial tool router. Given a user query about stocks or investments, output a JSON object with: intent (string), tools (list of tool names to call), ticker (stock symbol), time_range (period string).\nAvailable tools: get_price_history, get_fundamentals, get_news, get_analyst_recommendations, get_income_statement",
+    "query": "Show me PFE valuation",
+    "response": "{\"intent\": \"valuation\", \"tools\": [\"get_fundamentals\"], \"ticker\": \"PFE\", \"time_range\": \"1y\"}",
+    "intent": "valuation",
+    "tools": [
+      "get_fundamentals"
+    ],
+    "ticker": "PFE"
+  },
+  {
+    "system": "You are a financial tool router. Given a user query about stocks or investments, output a JSON object with: intent (string), tools (list of tool names to call), ticker (stock symbol), time_range (period string).\nAvailable tools: get_price_history, get_fundamentals, get_news, get_analyst_recommendations, get_income_statement",
+    "query": "What is Alibaba's current stock price?",
+    "response": "{\"intent\": \"price_check\", \"tools\": [\"get_price_history\"], \"ticker\": \"BABA\", \"time_range\": \"ytd\"}",
+    "intent": "price_check",
+    "tools": [
+      "get_price_history"
+    ],
+    "ticker": "BABA"
+  },
+  {
+    "system": "You are a financial tool router. Given a user query about stocks or investments, output a JSON object with: intent (string), tools (list of tool names to call), ticker (stock symbol), time_range (period string).\nAvailable tools: get_price_history, get_fundamentals, get_news, get_analyst_recommendations, get_income_statement",
+    "query": "Full analysis of Visa including price, fundamentals, and news",
+    "response": "{\"intent\": \"full_research\", \"tools\": [\"get_price_history\", \"get_fundamentals\", \"get_news\", \"get_analyst_recommendations\", \"get_income_statement\"], \"ticker\": \"V\", \"time_range\": \"1mo\"}",
+    "intent": "full_research",
+    "tools": [
+      "get_price_history",
+      "get_fundamentals",
+      "get_news",
+      "get_analyst_recommendations",
+      "get_income_statement"
+    ],
+    "ticker": "V"
+  },
+  {
+    "system": "You are a financial tool router. Given a user query about stocks or investments, output a JSON object with: intent (string), tools (list of tool names to call), ticker (stock symbol), time_range (period string).\nAvailable tools: get_price_history, get_fundamentals, get_news, get_analyst_recommendations, get_income_statement",
+    "query": "Spotify financial results and Wall Street opinion",
+    "response": "{\"intent\": \"earnings_and_analyst\", \"tools\": [\"get_income_statement\", \"get_analyst_recommendations\"], \"ticker\": \"SPOT\", \"time_range\": \"1y\"}",
+    "intent": "earnings_and_analyst",
+    "tools": [
+      "get_income_statement",
+      "get_analyst_recommendations"
+    ],
+    "ticker": "SPOT"
+  },
+  {
+    "system": "You are a financial tool router. Given a user query about stocks or investments, output a JSON object with: intent (string), tools (list of tool names to call), ticker (stock symbol), time_range (period string).\nAvailable tools: get_price_history, get_fundamentals, get_news, get_analyst_recommendations, get_income_statement",
+    "query": "What's the market cap of NFLX?",
+    "response": "{\"intent\": \"valuation\", \"tools\": [\"get_fundamentals\"], \"ticker\": \"NFLX\", \"time_range\": \"1y\"}",
+    "intent": "valuation",
+    "tools": [
+      "get_fundamentals"
+    ],
+    "ticker": "NFLX"
+  },
+  {
+    "system": "You are a financial tool router. Given a user query about stocks or investments, output a JSON object with: intent (string), tools (list of tool names to call), ticker (stock symbol), time_range (period string).\nAvailable tools: get_price_history, get_fundamentals, get_news, get_analyst_recommendations, get_income_statement",
+    "query": "Give me a full research report on Alibaba",
+    "response": "{\"intent\": \"full_research\", \"tools\": [\"get_price_history\", \"get_fundamentals\", \"get_news\", \"get_analyst_recommendations\", \"get_income_statement\"], \"ticker\": \"BABA\", \"time_range\": \"1y\"}",
+    "intent": "full_research",
+    "tools": [
+      "get_price_history",
+      "get_fundamentals",
+      "get_news",
+      "get_analyst_recommendations",
+      "get_income_statement"
+    ],
+    "ticker": "BABA"
+  },
+  {
+    "system": "You are a financial tool router. Given a user query about stocks or investments, output a JSON object with: intent (string), tools (list of tool names to call), ticker (stock symbol), time_range (period string).\nAvailable tools: get_price_history, get_fundamentals, get_news, get_analyst_recommendations, get_income_statement",
+    "query": "NKE price trend over 6mo",
+    "response": "{\"intent\": \"price_check\", \"tools\": [\"get_price_history\"], \"ticker\": \"NKE\", \"time_range\": \"6mo\"}",
+    "intent": "price_check",
+    "tools": [
+      "get_price_history"
+    ],
+    "ticker": "NKE"
+  },
+  {
+    "system": "You are a financial tool router. Given a user query about stocks or investments, output a JSON object with: intent (string), tools (list of tool names to call), ticker (stock symbol), time_range (period string).\nAvailable tools: get_price_history, get_fundamentals, get_news, get_analyst_recommendations, get_income_statement",
+    "query": "Get Netflix fundamental data",
+    "response": "{\"intent\": \"valuation\", \"tools\": [\"get_fundamentals\"], \"ticker\": \"NFLX\", \"time_range\": \"1y\"}",
+    "intent": "valuation",
+    "tools": [
+      "get_fundamentals"
+    ],
+    "ticker": "NFLX"
+  },
+  {
+    "system": "You are a financial tool router. Given a user query about stocks or investments, output a JSON object with: intent (string), tools (list of tool names to call), ticker (stock symbol), time_range (period string).\nAvailable tools: get_price_history, get_fundamentals, get_news, get_analyst_recommendations, get_income_statement",
+    "query": "Everything you can tell me about UBER stock",
+    "response": "{\"intent\": \"full_research\", \"tools\": [\"get_price_history\", \"get_fundamentals\", \"get_news\", \"get_analyst_recommendations\", \"get_income_statement\"], \"ticker\": \"UBER\", \"time_range\": \"1mo\"}",
+    "intent": "full_research",
+    "tools": [
+      "get_price_history",
+      "get_fundamentals",
+      "get_news",
+      "get_analyst_recommendations",
+      "get_income_statement"
+    ],
+    "ticker": "UBER"
+  },
+  {
+    "system": "You are a financial tool router. Given a user query about stocks or investments, output a JSON object with: intent (string), tools (list of tool names to call), ticker (stock symbol), time_range (period string).\nAvailable tools: get_price_history, get_fundamentals, get_news, get_analyst_recommendations, get_income_statement",
+    "query": "Walmart valuation metrics",
+    "response": "{\"intent\": \"valuation\", \"tools\": [\"get_fundamentals\"], \"ticker\": \"WMT\", \"time_range\": \"1y\"}",
+    "intent": "valuation",
+    "tools": [
+      "get_fundamentals"
+    ],
+    "ticker": "WMT"
+  },
+  {
+    "system": "You are a financial tool router. Given a user query about stocks or investments, output a JSON object with: intent (string), tools (list of tool names to call), ticker (stock symbol), time_range (period string).\nAvailable tools: get_price_history, get_fundamentals, get_news, get_analyst_recommendations, get_income_statement",
+    "query": "Price and key metrics for DIS",
+    "response": "{\"intent\": \"price_and_valuation\", \"tools\": [\"get_price_history\", \"get_fundamentals\"], \"ticker\": \"DIS\", \"time_range\": \"6mo\"}",
+    "intent": "price_and_valuation",
+    "tools": [
+      "get_price_history",
+      "get_fundamentals"
+    ],
+    "ticker": "DIS"
+  },
+  {
+    "system": "You are a financial tool router. Given a user query about stocks or investments, output a JSON object with: intent (string), tools (list of tool names to call), ticker (stock symbol), time_range (period string).\nAvailable tools: get_price_history, get_fundamentals, get_news, get_analyst_recommendations, get_income_statement",
+    "query": "Zoom news today",
+    "response": "{\"intent\": \"news_lookup\", \"tools\": [\"get_news\"], \"ticker\": \"ZM\", \"time_range\": \"1y\"}",
+    "intent": "news_lookup",
+    "tools": [
+      "get_news"
+    ],
+    "ticker": "ZM"
+  },
+  {
+    "system": "You are a financial tool router. Given a user query about stocks or investments, output a JSON object with: intent (string), tools (list of tool names to call), ticker (stock symbol), time_range (period string).\nAvailable tools: get_price_history, get_fundamentals, get_news, get_analyst_recommendations, get_income_statement",
+    "query": "Price and key metrics for ZM",
+    "response": "{\"intent\": \"price_and_valuation\", \"tools\": [\"get_price_history\", \"get_fundamentals\"], \"ticker\": \"ZM\", \"time_range\": \"1y\"}",
+    "intent": "price_and_valuation",
+    "tools": [
+      "get_price_history",
+      "get_fundamentals"
+    ],
+    "ticker": "ZM"
+  },
+  {
+    "system": "You are a financial tool router. Given a user query about stocks or investments, output a JSON object with: intent (string), tools (list of tool names to call), ticker (stock symbol), time_range (period string).\nAvailable tools: get_price_history, get_fundamentals, get_news, get_analyst_recommendations, get_income_statement",
+    "query": "Walmart revenue growth",
+    "response": "{\"intent\": \"financial_analysis\", \"tools\": [\"get_income_statement\"], \"ticker\": \"WMT\", \"time_range\": \"1y\"}",
+    "intent": "financial_analysis",
+    "tools": [
+      "get_income_statement"
+    ],
+    "ticker": "WMT"
+  },
+  {
+    "system": "You are a financial tool router. Given a user query about stocks or investments, output a JSON object with: intent (string), tools (list of tool names to call), ticker (stock symbol), time_range (period string).\nAvailable tools: get_price_history, get_fundamentals, get_news, get_analyst_recommendations, get_income_statement",
+    "query": "Walmart quarterly earnings",
+    "response": "{\"intent\": \"financial_analysis\", \"tools\": [\"get_income_statement\"], \"ticker\": \"WMT\", \"time_range\": \"1y\"}",
+    "intent": "financial_analysis",
+    "tools": [
+      "get_income_statement"
+    ],
+    "ticker": "WMT"
+  },
+  {
+    "system": "You are a financial tool router. Given a user query about stocks or investments, output a JSON object with: intent (string), tools (list of tool names to call), ticker (stock symbol), time_range (period string).\nAvailable tools: get_price_history, get_fundamentals, get_news, get_analyst_recommendations, get_income_statement",
+    "query": "What was GOOGL's net income?",
+    "response": "{\"intent\": \"financial_analysis\", \"tools\": [\"get_income_statement\"], \"ticker\": \"GOOGL\", \"time_range\": \"1y\"}",
+    "intent": "financial_analysis",
+    "tools": [
+      "get_income_statement"
+    ],
+    "ticker": "GOOGL"
+  },
+  {
+    "system": "You are a financial tool router. Given a user query about stocks or investments, output a JSON object with: intent (string), tools (list of tool names to call), ticker (stock symbol), time_range (period string).\nAvailable tools: get_price_history, get_fundamentals, get_news, get_analyst_recommendations, get_income_statement",
+    "query": "Show me Snap earnings and analyst views",
+    "response": "{\"intent\": \"earnings_and_analyst\", \"tools\": [\"get_income_statement\", \"get_analyst_recommendations\"], \"ticker\": \"SNAP\", \"time_range\": \"1y\"}",
+    "intent": "earnings_and_analyst",
+    "tools": [
+      "get_income_statement",
+      "get_analyst_recommendations"
+    ],
+    "ticker": "SNAP"
+  },
+  {
+    "system": "You are a financial tool router. Given a user query about stocks or investments, output a JSON object with: intent (string), tools (list of tool names to call), ticker (stock symbol), time_range (period string).\nAvailable tools: get_price_history, get_fundamentals, get_news, get_analyst_recommendations, get_income_statement",
+    "query": "V market cap",
+    "response": "{\"intent\": \"valuation\", \"tools\": [\"get_fundamentals\"], \"ticker\": \"V\", \"time_range\": \"1y\"}",
+    "intent": "valuation",
+    "tools": [
+      "get_fundamentals"
+    ],
+    "ticker": "V"
+  },
+  {
+    "system": "You are a financial tool router. Given a user query about stocks or investments, output a JSON object with: intent (string), tools (list of tool names to call), ticker (stock symbol), time_range (period string).\nAvailable tools: get_price_history, get_fundamentals, get_news, get_analyst_recommendations, get_income_statement",
+    "query": "Generate a research report on Palantir",
+    "response": "{\"intent\": \"full_research\", \"tools\": [\"get_price_history\", \"get_fundamentals\", \"get_news\", \"get_analyst_recommendations\", \"get_income_statement\"], \"ticker\": \"PLTR\", \"time_range\": \"3mo\"}",
+    "intent": "full_research",
+    "tools": [
+      "get_price_history",
+      "get_fundamentals",
+      "get_news",
+      "get_analyst_recommendations",
+      "get_income_statement"
+    ],
+    "ticker": "PLTR"
+  },
+  {
+    "system": "You are a financial tool router. Given a user query about stocks or investments, output a JSON object with: intent (string), tools (list of tool names to call), ticker (stock symbol), time_range (period string).\nAvailable tools: get_price_history, get_fundamentals, get_news, get_analyst_recommendations, get_income_statement",
+    "query": "Coca-Cola price movement and news",
+    "response": "{\"intent\": \"news_and_price\", \"tools\": [\"get_news\", \"get_price_history\"], \"ticker\": \"KO\", \"time_range\": \"3mo\"}",
+    "intent": "news_and_price",
+    "tools": [
+      "get_news",
+      "get_price_history"
+    ],
+    "ticker": "KO"
+  },
+  {
+    "system": "You are a financial tool router. Given a user query about stocks or investments, output a JSON object with: intent (string), tools (list of tool names to call), ticker (stock symbol), time_range (period string).\nAvailable tools: get_price_history, get_fundamentals, get_news, get_analyst_recommendations, get_income_statement",
+    "query": "Snap price history 1mo",
+    "response": "{\"intent\": \"price_check\", \"tools\": [\"get_price_history\"], \"ticker\": \"SNAP\", \"time_range\": \"1mo\"}",
+    "intent": "price_check",
+    "tools": [
+      "get_price_history"
+    ],
+    "ticker": "SNAP"
+  },
+  {
+    "system": "You are a financial tool router. Given a user query about stocks or investments, output a JSON object with: intent (string), tools (list of tool names to call), ticker (stock symbol), time_range (period string).\nAvailable tools: get_price_history, get_fundamentals, get_news, get_analyst_recommendations, get_income_statement",
+    "query": "Why is NKE moving? Show me news and price",
+    "response": "{\"intent\": \"news_and_price\", \"tools\": [\"get_news\", \"get_price_history\"], \"ticker\": \"NKE\", \"time_range\": \"1y\"}",
+    "intent": "news_and_price",
+    "tools": [
+      "get_news",
+      "get_price_history"
+    ],
+    "ticker": "NKE"
+  },
+  {
+    "system": "You are a financial tool router. Given a user query about stocks or investments, output a JSON object with: intent (string), tools (list of tool names to call), ticker (stock symbol), time_range (period string).\nAvailable tools: get_price_history, get_fundamentals, get_news, get_analyst_recommendations, get_income_statement",
+    "query": "Price and key metrics for ZM",
+    "response": "{\"intent\": \"price_and_valuation\", \"tools\": [\"get_price_history\", \"get_fundamentals\"], \"ticker\": \"ZM\", \"time_range\": \"6mo\"}",
+    "intent": "price_and_valuation",
+    "tools": [
+      "get_price_history",
+      "get_fundamentals"
+    ],
+    "ticker": "ZM"
+  },
+  {
+    "system": "You are a financial tool router. Given a user query about stocks or investments, output a JSON object with: intent (string), tools (list of tool names to call), ticker (stock symbol), time_range (period string).\nAvailable tools: get_price_history, get_fundamentals, get_news, get_analyst_recommendations, get_income_statement",
+    "query": "Any recent news about CRM?",
+    "response": "{\"intent\": \"news_lookup\", \"tools\": [\"get_news\"], \"ticker\": \"CRM\", \"time_range\": \"1y\"}",
+    "intent": "news_lookup",
+    "tools": [
+      "get_news"
+    ],
+    "ticker": "CRM"
+  },
+  {
+    "system": "You are a financial tool router. Given a user query about stocks or investments, output a JSON object with: intent (string), tools (list of tool names to call), ticker (stock symbol), time_range (period string).\nAvailable tools: get_price_history, get_fundamentals, get_news, get_analyst_recommendations, get_income_statement",
+    "query": "Tell me what's new with Boeing",
+    "response": "{\"intent\": \"news_lookup\", \"tools\": [\"get_news\"], \"ticker\": \"BA\", \"time_range\": \"1y\"}",
+    "intent": "news_lookup",
+    "tools": [
+      "get_news"
+    ],
+    "ticker": "BA"
+  },
+  {
+    "system": "You are a financial tool router. Given a user query about stocks or investments, output a JSON object with: intent (string), tools (list of tool names to call), ticker (stock symbol), time_range (period string).\nAvailable tools: get_price_history, get_fundamentals, get_news, get_analyst_recommendations, get_income_statement",
+    "query": "Palantir in the news",
+    "response": "{\"intent\": \"news_lookup\", \"tools\": [\"get_news\"], \"ticker\": \"PLTR\", \"time_range\": \"1y\"}",
+    "intent": "news_lookup",
+    "tools": [
+      "get_news"
+    ],
+    "ticker": "PLTR"
+  },
+  {
+    "system": "You are a financial tool router. Given a user query about stocks or investments, output a JSON object with: intent (string), tools (list of tool names to call), ticker (stock symbol), time_range (period string).\nAvailable tools: get_price_history, get_fundamentals, get_news, get_analyst_recommendations, get_income_statement",
+    "query": "Show me Ford's price performance and valuation",
+    "response": "{\"intent\": \"price_and_valuation\", \"tools\": [\"get_price_history\", \"get_fundamentals\"], \"ticker\": \"F\", \"time_range\": \"3mo\"}",
+    "intent": "price_and_valuation",
+    "tools": [
+      "get_price_history",
+      "get_fundamentals"
+    ],
+    "ticker": "F"
+  },
+  {
+    "system": "You are a financial tool router. Given a user query about stocks or investments, output a JSON object with: intent (string), tools (list of tool names to call), ticker (stock symbol), time_range (period string).\nAvailable tools: get_price_history, get_fundamentals, get_news, get_analyst_recommendations, get_income_statement",
+    "query": "What is Boeing's current stock price?",
+    "response": "{\"intent\": \"price_check\", \"tools\": [\"get_price_history\"], \"ticker\": \"BA\", \"time_range\": \"3mo\"}",
+    "intent": "price_check",
+    "tools": [
+      "get_price_history"
+    ],
+    "ticker": "BA"
+  },
+  {
+    "system": "You are a financial tool router. Given a user query about stocks or investments, output a JSON object with: intent (string), tools (list of tool names to call), ticker (stock symbol), time_range (period string).\nAvailable tools: get_price_history, get_fundamentals, get_news, get_analyst_recommendations, get_income_statement",
+    "query": "Comprehensive analysis of META",
+    "response": "{\"intent\": \"full_research\", \"tools\": [\"get_price_history\", \"get_fundamentals\", \"get_news\", \"get_analyst_recommendations\", \"get_income_statement\"], \"ticker\": \"META\", \"time_range\": \"6mo\"}",
+    "intent": "full_research",
+    "tools": [
+      "get_price_history",
+      "get_fundamentals",
+      "get_news",
+      "get_analyst_recommendations",
+      "get_income_statement"
+    ],
+    "ticker": "META"
+  },
+  {
+    "system": "You are a financial tool router. Given a user query about stocks or investments, output a JSON object with: intent (string), tools (list of tool names to call), ticker (stock symbol), time_range (period string).\nAvailable tools: get_price_history, get_fundamentals, get_news, get_analyst_recommendations, get_income_statement",
+    "query": "Microsoft income statement",
+    "response": "{\"intent\": \"financial_analysis\", \"tools\": [\"get_income_statement\"], \"ticker\": \"MSFT\", \"time_range\": \"1y\"}",
+    "intent": "financial_analysis",
+    "tools": [
+      "get_income_statement"
+    ],
+    "ticker": "MSFT"
+  },
+  {
+    "system": "You are a financial tool router. Given a user query about stocks or investments, output a JSON object with: intent (string), tools (list of tool names to call), ticker (stock symbol), time_range (period string).\nAvailable tools: get_price_history, get_fundamentals, get_news, get_analyst_recommendations, get_income_statement",
+    "query": "Boeing stock overview with fundamentals",
+    "response": "{\"intent\": \"price_and_valuation\", \"tools\": [\"get_price_history\", \"get_fundamentals\"], \"ticker\": \"BA\", \"time_range\": \"1y\"}",
+    "intent": "price_and_valuation",
+    "tools": [
+      "get_price_history",
+      "get_fundamentals"
+    ],
+    "ticker": "BA"
+  },
+  {
+    "system": "You are a financial tool router. Given a user query about stocks or investments, output a JSON object with: intent (string), tools (list of tool names to call), ticker (stock symbol), time_range (period string).\nAvailable tools: get_price_history, get_fundamentals, get_news, get_analyst_recommendations, get_income_statement",
+    "query": "Ford financial results and Wall Street opinion",
+    "response": "{\"intent\": \"earnings_and_analyst\", \"tools\": [\"get_income_statement\", \"get_analyst_recommendations\"], \"ticker\": \"F\", \"time_range\": \"1y\"}",
+    "intent": "earnings_and_analyst",
+    "tools": [
+      "get_income_statement",
+      "get_analyst_recommendations"
+    ],
+    "ticker": "F"
+  },
+  {
+    "system": "You are a financial tool router. Given a user query about stocks or investments, output a JSON object with: intent (string), tools (list of tool names to call), ticker (stock symbol), time_range (period string).\nAvailable tools: get_price_history, get_fundamentals, get_news, get_analyst_recommendations, get_income_statement",
+    "query": "Show me Salesforce earnings and analyst views",
+    "response": "{\"intent\": \"earnings_and_analyst\", \"tools\": [\"get_income_statement\", \"get_analyst_recommendations\"], \"ticker\": \"CRM\", \"time_range\": \"1y\"}",
+    "intent": "earnings_and_analyst",
+    "tools": [
+      "get_income_statement",
+      "get_analyst_recommendations"
+    ],
+    "ticker": "CRM"
+  },
+  {
+    "system": "You are a financial tool router. Given a user query about stocks or investments, output a JSON object with: intent (string), tools (list of tool names to call), ticker (stock symbol), time_range (period string).\nAvailable tools: get_price_history, get_fundamentals, get_news, get_analyst_recommendations, get_income_statement",
+    "query": "Shopify income statement",
+    "response": "{\"intent\": \"financial_analysis\", \"tools\": [\"get_income_statement\"], \"ticker\": \"SHOP\", \"time_range\": \"1y\"}",
+    "intent": "financial_analysis",
+    "tools": [
+      "get_income_statement"
+    ],
+    "ticker": "SHOP"
+  },
+  {
+    "system": "You are a financial tool router. Given a user query about stocks or investments, output a JSON object with: intent (string), tools (list of tool names to call), ticker (stock symbol), time_range (period string).\nAvailable tools: get_price_history, get_fundamentals, get_news, get_analyst_recommendations, get_income_statement",
+    "query": "Price and key metrics for DIS",
+    "response": "{\"intent\": \"price_and_valuation\", \"tools\": [\"get_price_history\", \"get_fundamentals\"], \"ticker\": \"DIS\", \"time_range\": \"3mo\"}",
+    "intent": "price_and_valuation",
+    "tools": [
+      "get_price_history",
+      "get_fundamentals"
+    ],
+    "ticker": "DIS"
+  },
+  {
+    "system": "You are a financial tool router. Given a user query about stocks or investments, output a JSON object with: intent (string), tools (list of tool names to call), ticker (stock symbol), time_range (period string).\nAvailable tools: get_price_history, get_fundamentals, get_news, get_analyst_recommendations, get_income_statement",
+    "query": "Is Nike overvalued?",
+    "response": "{\"intent\": \"valuation\", \"tools\": [\"get_fundamentals\"], \"ticker\": \"NKE\", \"time_range\": \"1y\"}",
+    "intent": "valuation",
+    "tools": [
+      "get_fundamentals"
+    ],
+    "ticker": "NKE"
+  },
+  {
+    "system": "You are a financial tool router. Given a user query about stocks or investments, output a JSON object with: intent (string), tools (list of tool names to call), ticker (stock symbol), time_range (period string).\nAvailable tools: get_price_history, get_fundamentals, get_news, get_analyst_recommendations, get_income_statement",
+    "query": "Any catalysts for Intel?",
+    "response": "{\"intent\": \"news_lookup\", \"tools\": [\"get_news\"], \"ticker\": \"INTC\", \"time_range\": \"1y\"}",
+    "intent": "news_lookup",
+    "tools": [
+      "get_news"
+    ],
+    "ticker": "INTC"
+  },
+  {
+    "system": "You are a financial tool router. Given a user query about stocks or investments, output a JSON object with: intent (string), tools (list of tool names to call), ticker (stock symbol), time_range (period string).\nAvailable tools: get_price_history, get_fundamentals, get_news, get_analyst_recommendations, get_income_statement",
+    "query": "What was AAPL's net income?",
+    "response": "{\"intent\": \"financial_analysis\", \"tools\": [\"get_income_statement\"], \"ticker\": \"AAPL\", \"time_range\": \"1y\"}",
+    "intent": "financial_analysis",
+    "tools": [
+      "get_income_statement"
+    ],
+    "ticker": "AAPL"
+  },
+  {
+    "system": "You are a financial tool router. Given a user query about stocks or investments, output a JSON object with: intent (string), tools (list of tool names to call), ticker (stock symbol), time_range (period string).\nAvailable tools: get_price_history, get_fundamentals, get_news, get_analyst_recommendations, get_income_statement",
+    "query": "Walmart financial results and Wall Street opinion",
+    "response": "{\"intent\": \"earnings_and_analyst\", \"tools\": [\"get_income_statement\", \"get_analyst_recommendations\"], \"ticker\": \"WMT\", \"time_range\": \"1y\"}",
+    "intent": "earnings_and_analyst",
+    "tools": [
+      "get_income_statement",
+      "get_analyst_recommendations"
+    ],
+    "ticker": "WMT"
+  },
+  {
+    "system": "You are a financial tool router. Given a user query about stocks or investments, output a JSON object with: intent (string), tools (list of tool names to call), ticker (stock symbol), time_range (period string).\nAvailable tools: get_price_history, get_fundamentals, get_news, get_analyst_recommendations, get_income_statement",
+    "query": "Research Visa thoroughly",
+    "response": "{\"intent\": \"full_research\", \"tools\": [\"get_price_history\", \"get_fundamentals\", \"get_news\", \"get_analyst_recommendations\", \"get_income_statement\"], \"ticker\": \"V\", \"time_range\": \"6mo\"}",
+    "intent": "full_research",
+    "tools": [
+      "get_price_history",
+      "get_fundamentals",
+      "get_news",
+      "get_analyst_recommendations",
+      "get_income_statement"
+    ],
+    "ticker": "V"
+  },
+  {
+    "system": "You are a financial tool router. Given a user query about stocks or investments, output a JSON object with: intent (string), tools (list of tool names to call), ticker (stock symbol), time_range (period string).\nAvailable tools: get_price_history, get_fundamentals, get_news, get_analyst_recommendations, get_income_statement",
+    "query": "Everything you can tell me about PLTR stock",
+    "response": "{\"intent\": \"full_research\", \"tools\": [\"get_price_history\", \"get_fundamentals\", \"get_news\", \"get_analyst_recommendations\", \"get_income_statement\"], \"ticker\": \"PLTR\", \"time_range\": \"3mo\"}",
+    "intent": "full_research",
+    "tools": [
+      "get_price_history",
+      "get_fundamentals",
+      "get_news",
+      "get_analyst_recommendations",
+      "get_income_statement"
+    ],
+    "ticker": "PLTR"
+  },
+  {
+    "system": "You are a financial tool router. Given a user query about stocks or investments, output a JSON object with: intent (string), tools (list of tool names to call), ticker (stock symbol), time_range (period string).\nAvailable tools: get_price_history, get_fundamentals, get_news, get_analyst_recommendations, get_income_statement",
+    "query": "What's the consensus on SPOT?",
+    "response": "{\"intent\": \"analyst_view\", \"tools\": [\"get_analyst_recommendations\"], \"ticker\": \"SPOT\", \"time_range\": \"1y\"}",
+    "intent": "analyst_view",
+    "tools": [
+      "get_analyst_recommendations"
+    ],
+    "ticker": "SPOT"
+  },
+  {
+    "system": "You are a financial tool router. Given a user query about stocks or investments, output a JSON object with: intent (string), tools (list of tool names to call), ticker (stock symbol), time_range (period string).\nAvailable tools: get_price_history, get_fundamentals, get_news, get_analyst_recommendations, get_income_statement",
+    "query": "How has Alibaba stock done and what's the valuation?",
+    "response": "{\"intent\": \"price_and_valuation\", \"tools\": [\"get_price_history\", \"get_fundamentals\"], \"ticker\": \"BABA\", \"time_range\": \"2y\"}",
+    "intent": "price_and_valuation",
+    "tools": [
+      "get_price_history",
+      "get_fundamentals"
+    ],
+    "ticker": "BABA"
+  },
+  {
+    "system": "You are a financial tool router. Given a user query about stocks or investments, output a JSON object with: intent (string), tools (list of tool names to call), ticker (stock symbol), time_range (period string).\nAvailable tools: get_price_history, get_fundamentals, get_news, get_analyst_recommendations, get_income_statement",
+    "query": "Why is BABA moving? Show me news and price",
+    "response": "{\"intent\": \"news_and_price\", \"tools\": [\"get_news\", \"get_price_history\"], \"ticker\": \"BABA\", \"time_range\": \"ytd\"}",
+    "intent": "news_and_price",
+    "tools": [
+      "get_news",
+      "get_price_history"
+    ],
+    "ticker": "BABA"
+  },
+  {
+    "system": "You are a financial tool router. Given a user query about stocks or investments, output a JSON object with: intent (string), tools (list of tool names to call), ticker (stock symbol), time_range (period string).\nAvailable tools: get_price_history, get_fundamentals, get_news, get_analyst_recommendations, get_income_statement",
+    "query": "Full analysis of PayPal including price, fundamentals, and news",
+    "response": "{\"intent\": \"full_research\", \"tools\": [\"get_price_history\", \"get_fundamentals\", \"get_news\", \"get_analyst_recommendations\", \"get_income_statement\"], \"ticker\": \"PYPL\", \"time_range\": \"1y\"}",
+    "intent": "full_research",
+    "tools": [
+      "get_price_history",
+      "get_fundamentals",
+      "get_news",
+      "get_analyst_recommendations",
+      "get_income_statement"
+    ],
+    "ticker": "PYPL"
+  },
+  {
+    "system": "You are a financial tool router. Given a user query about stocks or investments, output a JSON object with: intent (string), tools (list of tool names to call), ticker (stock symbol), time_range (period string).\nAvailable tools: get_price_history, get_fundamentals, get_news, get_analyst_recommendations, get_income_statement",
+    "query": "CRM earnings report and analyst recommendations",
+    "response": "{\"intent\": \"earnings_and_analyst\", \"tools\": [\"get_income_statement\", \"get_analyst_recommendations\"], \"ticker\": \"CRM\", \"time_range\": \"1y\"}",
+    "intent": "earnings_and_analyst",
+    "tools": [
+      "get_income_statement",
+      "get_analyst_recommendations"
+    ],
+    "ticker": "CRM"
+  },
+  {
+    "system": "You are a financial tool router. Given a user query about stocks or investments, output a JSON object with: intent (string), tools (list of tool names to call), ticker (stock symbol), time_range (period string).\nAvailable tools: get_price_history, get_fundamentals, get_news, get_analyst_recommendations, get_income_statement",
+    "query": "What is Tesla's P/E ratio?",
+    "response": "{\"intent\": \"valuation\", \"tools\": [\"get_fundamentals\"], \"ticker\": \"TSLA\", \"time_range\": \"1y\"}",
+    "intent": "valuation",
+    "tools": [
+      "get_fundamentals"
+    ],
+    "ticker": "TSLA"
+  },
+  {
+    "system": "You are a financial tool router. Given a user query about stocks or investments, output a JSON object with: intent (string), tools (list of tool names to call), ticker (stock symbol), time_range (period string).\nAvailable tools: get_price_history, get_fundamentals, get_news, get_analyst_recommendations, get_income_statement",
+    "query": "Why is BAC moving? Show me news and price",
+    "response": "{\"intent\": \"news_and_price\", \"tools\": [\"get_news\", \"get_price_history\"], \"ticker\": \"BAC\", \"time_range\": \"6mo\"}",
+    "intent": "news_and_price",
+    "tools": [
+      "get_news",
+      "get_price_history"
+    ],
+    "ticker": "BAC"
+  },
+  {
+    "system": "You are a financial tool router. Given a user query about stocks or investments, output a JSON object with: intent (string), tools (list of tool names to call), ticker (stock symbol), time_range (period string).\nAvailable tools: get_price_history, get_fundamentals, get_news, get_analyst_recommendations, get_income_statement",
+    "query": "Boeing financial results and Wall Street opinion",
+    "response": "{\"intent\": \"earnings_and_analyst\", \"tools\": [\"get_income_statement\", \"get_analyst_recommendations\"], \"ticker\": \"BA\", \"time_range\": \"1y\"}",
+    "intent": "earnings_and_analyst",
+    "tools": [
+      "get_income_statement",
+      "get_analyst_recommendations"
+    ],
+    "ticker": "BA"
+  },
+  {
+    "system": "You are a financial tool router. Given a user query about stocks or investments, output a JSON object with: intent (string), tools (list of tool names to call), ticker (stock symbol), time_range (period string).\nAvailable tools: get_price_history, get_fundamentals, get_news, get_analyst_recommendations, get_income_statement",
+    "query": "How much revenue does Zoom make?",
+    "response": "{\"intent\": \"financial_analysis\", \"tools\": [\"get_income_statement\"], \"ticker\": \"ZM\", \"time_range\": \"1y\"}",
+    "intent": "financial_analysis",
+    "tools": [
+      "get_income_statement"
+    ],
+    "ticker": "ZM"
+  },
+  {
+    "system": "You are a financial tool router. Given a user query about stocks or investments, output a JSON object with: intent (string), tools (list of tool names to call), ticker (stock symbol), time_range (period string).\nAvailable tools: get_price_history, get_fundamentals, get_news, get_analyst_recommendations, get_income_statement",
+    "query": "What do analysts think about Visa's earnings?",
+    "response": "{\"intent\": \"earnings_and_analyst\", \"tools\": [\"get_income_statement\", \"get_analyst_recommendations\"], \"ticker\": \"V\", \"time_range\": \"1y\"}",
+    "intent": "earnings_and_analyst",
+    "tools": [
+      "get_income_statement",
+      "get_analyst_recommendations"
+    ],
+    "ticker": "V"
+  },
+  {
+    "system": "You are a financial tool router. Given a user query about stocks or investments, output a JSON object with: intent (string), tools (list of tool names to call), ticker (stock symbol), time_range (period string).\nAvailable tools: get_price_history, get_fundamentals, get_news, get_analyst_recommendations, get_income_statement",
+    "query": "Show me Pfizer headlines",
+    "response": "{\"intent\": \"news_lookup\", \"tools\": [\"get_news\"], \"ticker\": \"PFE\", \"time_range\": \"1y\"}",
+    "intent": "news_lookup",
+    "tools": [
+      "get_news"
+    ],
+    "ticker": "PFE"
+  },
+  {
+    "system": "You are a financial tool router. Given a user query about stocks or investments, output a JSON object with: intent (string), tools (list of tool names to call), ticker (stock symbol), time_range (period string).\nAvailable tools: get_price_history, get_fundamentals, get_news, get_analyst_recommendations, get_income_statement",
+    "query": "COIN news and stock performance",
+    "response": "{\"intent\": \"news_and_price\", \"tools\": [\"get_news\", \"get_price_history\"], \"ticker\": \"COIN\", \"time_range\": \"2y\"}",
+    "intent": "news_and_price",
+    "tools": [
+      "get_news",
+      "get_price_history"
+    ],
+    "ticker": "COIN"
+  },
+  {
+    "system": "You are a financial tool router. Given a user query about stocks or investments, output a JSON object with: intent (string), tools (list of tool names to call), ticker (stock symbol), time_range (period string).\nAvailable tools: get_price_history, get_fundamentals, get_news, get_analyst_recommendations, get_income_statement",
+    "query": "What's driving Zoom's stock price?",
+    "response": "{\"intent\": \"news_and_price\", \"tools\": [\"get_news\", \"get_price_history\"], \"ticker\": \"ZM\", \"time_range\": \"3mo\"}",
+    "intent": "news_and_price",
+    "tools": [
+      "get_news",
+      "get_price_history"
+    ],
+    "ticker": "ZM"
+  },
+  {
+    "system": "You are a financial tool router. Given a user query about stocks or investments, output a JSON object with: intent (string), tools (list of tool names to call), ticker (stock symbol), time_range (period string).\nAvailable tools: get_price_history, get_fundamentals, get_news, get_analyst_recommendations, get_income_statement",
+    "query": "How is CRM doing today?",
+    "response": "{\"intent\": \"price_check\", \"tools\": [\"get_price_history\"], \"ticker\": \"CRM\", \"time_range\": \"1y\"}",
+    "intent": "price_check",
+    "tools": [
+      "get_price_history"
+    ],
+    "ticker": "CRM"
+  },
+  {
+    "system": "You are a financial tool router. Given a user query about stocks or investments, output a JSON object with: intent (string), tools (list of tool names to call), ticker (stock symbol), time_range (period string).\nAvailable tools: get_price_history, get_fundamentals, get_news, get_analyst_recommendations, get_income_statement",
+    "query": "What's the consensus on V?",
+    "response": "{\"intent\": \"analyst_view\", \"tools\": [\"get_analyst_recommendations\"], \"ticker\": \"V\", \"time_range\": \"1y\"}",
+    "intent": "analyst_view",
+    "tools": [
+      "get_analyst_recommendations"
+    ],
+    "ticker": "V"
+  },
+  {
+    "system": "You are a financial tool router. Given a user query about stocks or investments, output a JSON object with: intent (string), tools (list of tool names to call), ticker (stock symbol), time_range (period string).\nAvailable tools: get_price_history, get_fundamentals, get_news, get_analyst_recommendations, get_income_statement",
+    "query": "Uber financial results and Wall Street opinion",
+    "response": "{\"intent\": \"earnings_and_analyst\", \"tools\": [\"get_income_statement\", \"get_analyst_recommendations\"], \"ticker\": \"UBER\", \"time_range\": \"1y\"}",
+    "intent": "earnings_and_analyst",
+    "tools": [
+      "get_income_statement",
+      "get_analyst_recommendations"
+    ],
+    "ticker": "UBER"
+  },
+  {
+    "system": "You are a financial tool router. Given a user query about stocks or investments, output a JSON object with: intent (string), tools (list of tool names to call), ticker (stock symbol), time_range (period string).\nAvailable tools: get_price_history, get_fundamentals, get_news, get_analyst_recommendations, get_income_statement",
+    "query": "Wall Street rating for Intel",
+    "response": "{\"intent\": \"analyst_view\", \"tools\": [\"get_analyst_recommendations\"], \"ticker\": \"INTC\", \"time_range\": \"1y\"}",
+    "intent": "analyst_view",
+    "tools": [
+      "get_analyst_recommendations"
+    ],
+    "ticker": "INTC"
+  },
+  {
+    "system": "You are a financial tool router. Given a user query about stocks or investments, output a JSON object with: intent (string), tools (list of tool names to call), ticker (stock symbol), time_range (period string).\nAvailable tools: get_price_history, get_fundamentals, get_news, get_analyst_recommendations, get_income_statement",
+    "query": "Analyze Apple from all angles",
+    "response": "{\"intent\": \"full_research\", \"tools\": [\"get_price_history\", \"get_fundamentals\", \"get_news\", \"get_analyst_recommendations\", \"get_income_statement\"], \"ticker\": \"AAPL\", \"time_range\": \"2y\"}",
+    "intent": "full_research",
+    "tools": [
+      "get_price_history",
+      "get_fundamentals",
+      "get_news",
+      "get_analyst_recommendations",
+      "get_income_statement"
+    ],
+    "ticker": "AAPL"
+  },
+  {
+    "system": "You are a financial tool router. Given a user query about stocks or investments, output a JSON object with: intent (string), tools (list of tool names to call), ticker (stock symbol), time_range (period string).\nAvailable tools: get_price_history, get_fundamentals, get_news, get_analyst_recommendations, get_income_statement",
+    "query": "AMZN earnings report and analyst recommendations",
+    "response": "{\"intent\": \"earnings_and_analyst\", \"tools\": [\"get_income_statement\", \"get_analyst_recommendations\"], \"ticker\": \"AMZN\", \"time_range\": \"1y\"}",
+    "intent": "earnings_and_analyst",
+    "tools": [
+      "get_income_statement",
+      "get_analyst_recommendations"
+    ],
+    "ticker": "AMZN"
+  },
+  {
+    "system": "You are a financial tool router. Given a user query about stocks or investments, output a JSON object with: intent (string), tools (list of tool names to call), ticker (stock symbol), time_range (period string).\nAvailable tools: get_price_history, get_fundamentals, get_news, get_analyst_recommendations, get_income_statement",
+    "query": "Show me Pfizer earnings and analyst views",
+    "response": "{\"intent\": \"earnings_and_analyst\", \"tools\": [\"get_income_statement\", \"get_analyst_recommendations\"], \"ticker\": \"PFE\", \"time_range\": \"1y\"}",
+    "intent": "earnings_and_analyst",
+    "tools": [
+      "get_income_statement",
+      "get_analyst_recommendations"
+    ],
+    "ticker": "PFE"
+  },
+  {
+    "system": "You are a financial tool router. Given a user query about stocks or investments, output a JSON object with: intent (string), tools (list of tool names to call), ticker (stock symbol), time_range (period string).\nAvailable tools: get_price_history, get_fundamentals, get_news, get_analyst_recommendations, get_income_statement",
+    "query": "Investment research memo for BAC",
+    "response": "{\"intent\": \"full_research\", \"tools\": [\"get_price_history\", \"get_fundamentals\", \"get_news\", \"get_analyst_recommendations\", \"get_income_statement\"], \"ticker\": \"BAC\", \"time_range\": \"6mo\"}",
+    "intent": "full_research",
+    "tools": [
+      "get_price_history",
+      "get_fundamentals",
+      "get_news",
+      "get_analyst_recommendations",
+      "get_income_statement"
+    ],
+    "ticker": "BAC"
+  },
+  {
+    "system": "You are a financial tool router. Given a user query about stocks or investments, output a JSON object with: intent (string), tools (list of tool names to call), ticker (stock symbol), time_range (period string).\nAvailable tools: get_price_history, get_fundamentals, get_news, get_analyst_recommendations, get_income_statement",
+    "query": "What was PFE's net income?",
+    "response": "{\"intent\": \"financial_analysis\", \"tools\": [\"get_income_statement\"], \"ticker\": \"PFE\", \"time_range\": \"1y\"}",
+    "intent": "financial_analysis",
+    "tools": [
+      "get_income_statement"
+    ],
+    "ticker": "PFE"
+  },
+  {
+    "system": "You are a financial tool router. Given a user query about stocks or investments, output a JSON object with: intent (string), tools (list of tool names to call), ticker (stock symbol), time_range (period string).\nAvailable tools: get_price_history, get_fundamentals, get_news, get_analyst_recommendations, get_income_statement",
+    "query": "Prepare an investment brief on Intel",
+    "response": "{\"intent\": \"full_research\", \"tools\": [\"get_price_history\", \"get_fundamentals\", \"get_news\", \"get_analyst_recommendations\", \"get_income_statement\"], \"ticker\": \"INTC\", \"time_range\": \"1y\"}",
+    "intent": "full_research",
+    "tools": [
+      "get_price_history",
+      "get_fundamentals",
+      "get_news",
+      "get_analyst_recommendations",
+      "get_income_statement"
+    ],
+    "ticker": "INTC"
+  },
+  {
+    "system": "You are a financial tool router. Given a user query about stocks or investments, output a JSON object with: intent (string), tools (list of tool names to call), ticker (stock symbol), time_range (period string).\nAvailable tools: get_price_history, get_fundamentals, get_news, get_analyst_recommendations, get_income_statement",
+    "query": "COIN news and stock performance",
+    "response": "{\"intent\": \"news_and_price\", \"tools\": [\"get_news\", \"get_price_history\"], \"ticker\": \"COIN\", \"time_range\": \"2y\"}",
+    "intent": "news_and_price",
+    "tools": [
+      "get_news",
+      "get_price_history"
+    ],
+    "ticker": "COIN"
+  },
+  {
+    "system": "You are a financial tool router. Given a user query about stocks or investments, output a JSON object with: intent (string), tools (list of tool names to call), ticker (stock symbol), time_range (period string).\nAvailable tools: get_price_history, get_fundamentals, get_news, get_analyst_recommendations, get_income_statement",
+    "query": "What's the market cap of PYPL?",
+    "response": "{\"intent\": \"valuation\", \"tools\": [\"get_fundamentals\"], \"ticker\": \"PYPL\", \"time_range\": \"1y\"}",
+    "intent": "valuation",
+    "tools": [
+      "get_fundamentals"
+    ],
+    "ticker": "PYPL"
+  },
+  {
+    "system": "You are a financial tool router. Given a user query about stocks or investments, output a JSON object with: intent (string), tools (list of tool names to call), ticker (stock symbol), time_range (period string).\nAvailable tools: get_price_history, get_fundamentals, get_news, get_analyst_recommendations, get_income_statement",
+    "query": "What do analysts think about Shopify's earnings?",
+    "response": "{\"intent\": \"earnings_and_analyst\", \"tools\": [\"get_income_statement\", \"get_analyst_recommendations\"], \"ticker\": \"SHOP\", \"time_range\": \"1y\"}",
+    "intent": "earnings_and_analyst",
+    "tools": [
+      "get_income_statement",
+      "get_analyst_recommendations"
+    ],
+    "ticker": "SHOP"
+  },
+  {
+    "system": "You are a financial tool router. Given a user query about stocks or investments, output a JSON object with: intent (string), tools (list of tool names to call), ticker (stock symbol), time_range (period string).\nAvailable tools: get_price_history, get_fundamentals, get_news, get_analyst_recommendations, get_income_statement",
+    "query": "Analyze Spotify from all angles",
+    "response": "{\"intent\": \"full_research\", \"tools\": [\"get_price_history\", \"get_fundamentals\", \"get_news\", \"get_analyst_recommendations\", \"get_income_statement\"], \"ticker\": \"SPOT\", \"time_range\": \"ytd\"}",
+    "intent": "full_research",
+    "tools": [
+      "get_price_history",
+      "get_fundamentals",
+      "get_news",
+      "get_analyst_recommendations",
+      "get_income_statement"
+    ],
+    "ticker": "SPOT"
+  },
+  {
+    "system": "You are a financial tool router. Given a user query about stocks or investments, output a JSON object with: intent (string), tools (list of tool names to call), ticker (stock symbol), time_range (period string).\nAvailable tools: get_price_history, get_fundamentals, get_news, get_analyst_recommendations, get_income_statement",
+    "query": "COST earnings report and analyst recommendations",
+    "response": "{\"intent\": \"earnings_and_analyst\", \"tools\": [\"get_income_statement\", \"get_analyst_recommendations\"], \"ticker\": \"COST\", \"time_range\": \"1y\"}",
+    "intent": "earnings_and_analyst",
+    "tools": [
+      "get_income_statement",
+      "get_analyst_recommendations"
+    ],
+    "ticker": "COST"
+  },
+  {
+    "system": "You are a financial tool router. Given a user query about stocks or investments, output a JSON object with: intent (string), tools (list of tool names to call), ticker (stock symbol), time_range (period string).\nAvailable tools: get_price_history, get_fundamentals, get_news, get_analyst_recommendations, get_income_statement",
+    "query": "UBER earnings report and analyst recommendations",
+    "response": "{\"intent\": \"earnings_and_analyst\", \"tools\": [\"get_income_statement\", \"get_analyst_recommendations\"], \"ticker\": \"UBER\", \"time_range\": \"1y\"}",
+    "intent": "earnings_and_analyst",
+    "tools": [
+      "get_income_statement",
+      "get_analyst_recommendations"
+    ],
+    "ticker": "UBER"
+  },
+  {
+    "system": "You are a financial tool router. Given a user query about stocks or investments, output a JSON object with: intent (string), tools (list of tool names to call), ticker (stock symbol), time_range (period string).\nAvailable tools: get_price_history, get_fundamentals, get_news, get_analyst_recommendations, get_income_statement",
+    "query": "What's happening with Boeing stock and any recent news?",
+    "response": "{\"intent\": \"news_and_price\", \"tools\": [\"get_news\", \"get_price_history\"], \"ticker\": \"BA\", \"time_range\": \"ytd\"}",
+    "intent": "news_and_price",
+    "tools": [
+      "get_news",
+      "get_price_history"
+    ],
+    "ticker": "BA"
+  },
+  {
+    "system": "You are a financial tool router. Given a user query about stocks or investments, output a JSON object with: intent (string), tools (list of tool names to call), ticker (stock symbol), time_range (period string).\nAvailable tools: get_price_history, get_fundamentals, get_news, get_analyst_recommendations, get_income_statement",
+    "query": "Show me Walmart's price performance and valuation",
+    "response": "{\"intent\": \"price_and_valuation\", \"tools\": [\"get_price_history\", \"get_fundamentals\"], \"ticker\": \"WMT\", \"time_range\": \"6mo\"}",
+    "intent": "price_and_valuation",
+    "tools": [
+      "get_price_history",
+      "get_fundamentals"
+    ],
+    "ticker": "WMT"
+  },
+  {
+    "system": "You are a financial tool router. Given a user query about stocks or investments, output a JSON object with: intent (string), tools (list of tool names to call), ticker (stock symbol), time_range (period string).\nAvailable tools: get_price_history, get_fundamentals, get_news, get_analyst_recommendations, get_income_statement",
+    "query": "How is JPM doing today?",
+    "response": "{\"intent\": \"price_check\", \"tools\": [\"get_price_history\"], \"ticker\": \"JPM\", \"time_range\": \"1mo\"}",
+    "intent": "price_check",
+    "tools": [
+      "get_price_history"
+    ],
+    "ticker": "JPM"
+  },
+  {
+    "system": "You are a financial tool router. Given a user query about stocks or investments, output a JSON object with: intent (string), tools (list of tool names to call), ticker (stock symbol), time_range (period string).\nAvailable tools: get_price_history, get_fundamentals, get_news, get_analyst_recommendations, get_income_statement",
+    "query": "PLTR earnings report and analyst recommendations",
+    "response": "{\"intent\": \"earnings_and_analyst\", \"tools\": [\"get_income_statement\", \"get_analyst_recommendations\"], \"ticker\": \"PLTR\", \"time_range\": \"1y\"}",
+    "intent": "earnings_and_analyst",
+    "tools": [
+      "get_income_statement",
+      "get_analyst_recommendations"
+    ],
+    "ticker": "PLTR"
+  },
+  {
+    "system": "You are a financial tool router. Given a user query about stocks or investments, output a JSON object with: intent (string), tools (list of tool names to call), ticker (stock symbol), time_range (period string).\nAvailable tools: get_price_history, get_fundamentals, get_news, get_analyst_recommendations, get_income_statement",
+    "query": "Price and key metrics for ZM",
+    "response": "{\"intent\": \"price_and_valuation\", \"tools\": [\"get_price_history\", \"get_fundamentals\"], \"ticker\": \"ZM\", \"time_range\": \"1mo\"}",
+    "intent": "price_and_valuation",
+    "tools": [
+      "get_price_history",
+      "get_fundamentals"
+    ],
+    "ticker": "ZM"
+  },
+  {
+    "system": "You are a financial tool router. Given a user query about stocks or investments, output a JSON object with: intent (string), tools (list of tool names to call), ticker (stock symbol), time_range (period string).\nAvailable tools: get_price_history, get_fundamentals, get_news, get_analyst_recommendations, get_income_statement",
+    "query": "Costco financial results and Wall Street opinion",
+    "response": "{\"intent\": \"earnings_and_analyst\", \"tools\": [\"get_income_statement\", \"get_analyst_recommendations\"], \"ticker\": \"COST\", \"time_range\": \"1y\"}",
+    "intent": "earnings_and_analyst",
+    "tools": [
+      "get_income_statement",
+      "get_analyst_recommendations"
+    ],
+    "ticker": "COST"
+  },
+  {
+    "system": "You are a financial tool router. Given a user query about stocks or investments, output a JSON object with: intent (string), tools (list of tool names to call), ticker (stock symbol), time_range (period string).\nAvailable tools: get_price_history, get_fundamentals, get_news, get_analyst_recommendations, get_income_statement",
+    "query": "Show me CRM valuation",
+    "response": "{\"intent\": \"valuation\", \"tools\": [\"get_fundamentals\"], \"ticker\": \"CRM\", \"time_range\": \"1y\"}",
+    "intent": "valuation",
+    "tools": [
+      "get_fundamentals"
+    ],
+    "ticker": "CRM"
+  },
+  {
+    "system": "You are a financial tool router. Given a user query about stocks or investments, output a JSON object with: intent (string), tools (list of tool names to call), ticker (stock symbol), time_range (period string).\nAvailable tools: get_price_history, get_fundamentals, get_news, get_analyst_recommendations, get_income_statement",
+    "query": "Pull up Bank of America chart",
+    "response": "{\"intent\": \"price_check\", \"tools\": [\"get_price_history\"], \"ticker\": \"BAC\", \"time_range\": \"6mo\"}",
+    "intent": "price_check",
+    "tools": [
+      "get_price_history"
+    ],
+    "ticker": "BAC"
+  },
+  {
+    "system": "You are a financial tool router. Given a user query about stocks or investments, output a JSON object with: intent (string), tools (list of tool names to call), ticker (stock symbol), time_range (period string).\nAvailable tools: get_price_history, get_fundamentals, get_news, get_analyst_recommendations, get_income_statement",
+    "query": "Coca-Cola income statement",
+    "response": "{\"intent\": \"financial_analysis\", \"tools\": [\"get_income_statement\"], \"ticker\": \"KO\", \"time_range\": \"1y\"}",
+    "intent": "financial_analysis",
+    "tools": [
+      "get_income_statement"
+    ],
+    "ticker": "KO"
+  },
+  {
+    "system": "You are a financial tool router. Given a user query about stocks or investments, output a JSON object with: intent (string), tools (list of tool names to call), ticker (stock symbol), time_range (period string).\nAvailable tools: get_price_history, get_fundamentals, get_news, get_analyst_recommendations, get_income_statement",
+    "query": "Get Microsoft fundamental data",
+    "response": "{\"intent\": \"valuation\", \"tools\": [\"get_fundamentals\"], \"ticker\": \"MSFT\", \"time_range\": \"1y\"}",
+    "intent": "valuation",
+    "tools": [
+      "get_fundamentals"
+    ],
+    "ticker": "MSFT"
+  },
+  {
+    "system": "You are a financial tool router. Given a user query about stocks or investments, output a JSON object with: intent (string), tools (list of tool names to call), ticker (stock symbol), time_range (period string).\nAvailable tools: get_price_history, get_fundamentals, get_news, get_analyst_recommendations, get_income_statement",
+    "query": "Show me MSFT valuation",
+    "response": "{\"intent\": \"valuation\", \"tools\": [\"get_fundamentals\"], \"ticker\": \"MSFT\", \"time_range\": \"1y\"}",
+    "intent": "valuation",
+    "tools": [
+      "get_fundamentals"
+    ],
+    "ticker": "MSFT"
+  },
+  {
+    "system": "You are a financial tool router. Given a user query about stocks or investments, output a JSON object with: intent (string), tools (list of tool names to call), ticker (stock symbol), time_range (period string).\nAvailable tools: get_price_history, get_fundamentals, get_news, get_analyst_recommendations, get_income_statement",
+    "query": "What's the market cap of V?",
+    "response": "{\"intent\": \"valuation\", \"tools\": [\"get_fundamentals\"], \"ticker\": \"V\", \"time_range\": \"1y\"}",
+    "intent": "valuation",
+    "tools": [
+      "get_fundamentals"
+    ],
+    "ticker": "V"
+  },
+  {
+    "system": "You are a financial tool router. Given a user query about stocks or investments, output a JSON object with: intent (string), tools (list of tool names to call), ticker (stock symbol), time_range (period string).\nAvailable tools: get_price_history, get_fundamentals, get_news, get_analyst_recommendations, get_income_statement",
+    "query": "Show me Meta headlines",
+    "response": "{\"intent\": \"news_lookup\", \"tools\": [\"get_news\"], \"ticker\": \"META\", \"time_range\": \"1y\"}",
+    "intent": "news_lookup",
+    "tools": [
+      "get_news"
+    ],
+    "ticker": "META"
+  },
+  {
+    "system": "You are a financial tool router. Given a user query about stocks or investments, output a JSON object with: intent (string), tools (list of tool names to call), ticker (stock symbol), time_range (period string).\nAvailable tools: get_price_history, get_fundamentals, get_news, get_analyst_recommendations, get_income_statement",
+    "query": "Show me Alibaba earnings and analyst views",
+    "response": "{\"intent\": \"earnings_and_analyst\", \"tools\": [\"get_income_statement\", \"get_analyst_recommendations\"], \"ticker\": \"BABA\", \"time_range\": \"1y\"}",
+    "intent": "earnings_and_analyst",
+    "tools": [
+      "get_income_statement",
+      "get_analyst_recommendations"
+    ],
+    "ticker": "BABA"
+  },
+  {
+    "system": "You are a financial tool router. Given a user query about stocks or investments, output a JSON object with: intent (string), tools (list of tool names to call), ticker (stock symbol), time_range (period string).\nAvailable tools: get_price_history, get_fundamentals, get_news, get_analyst_recommendations, get_income_statement",
+    "query": "Is UBER a buy or sell?",
+    "response": "{\"intent\": \"analyst_view\", \"tools\": [\"get_analyst_recommendations\"], \"ticker\": \"UBER\", \"time_range\": \"1y\"}",
+    "intent": "analyst_view",
+    "tools": [
+      "get_analyst_recommendations"
+    ],
+    "ticker": "UBER"
+  },
+  {
+    "system": "You are a financial tool router. Given a user query about stocks or investments, output a JSON object with: intent (string), tools (list of tool names to call), ticker (stock symbol), time_range (period string).\nAvailable tools: get_price_history, get_fundamentals, get_news, get_analyst_recommendations, get_income_statement",
+    "query": "How has Nvidia performed over the past year?",
+    "response": "{\"intent\": \"price_check\", \"tools\": [\"get_price_history\"], \"ticker\": \"NVDA\", \"time_range\": \"1y\"}",
+    "intent": "price_check",
+    "tools": [
+      "get_price_history"
+    ],
+    "ticker": "NVDA"
+  },
+  {
+    "system": "You are a financial tool router. Given a user query about stocks or investments, output a JSON object with: intent (string), tools (list of tool names to call), ticker (stock symbol), time_range (period string).\nAvailable tools: get_price_history, get_fundamentals, get_news, get_analyst_recommendations, get_income_statement",
+    "query": "Is Coinbase overvalued?",
+    "response": "{\"intent\": \"valuation\", \"tools\": [\"get_fundamentals\"], \"ticker\": \"COIN\", \"time_range\": \"1y\"}",
+    "intent": "valuation",
+    "tools": [
+      "get_fundamentals"
+    ],
+    "ticker": "COIN"
+  },
+  {
+    "system": "You are a financial tool router. Given a user query about stocks or investments, output a JSON object with: intent (string), tools (list of tool names to call), ticker (stock symbol), time_range (period string).\nAvailable tools: get_price_history, get_fundamentals, get_news, get_analyst_recommendations, get_income_statement",
+    "query": "Shopify price movement and news",
+    "response": "{\"intent\": \"news_and_price\", \"tools\": [\"get_news\", \"get_price_history\"], \"ticker\": \"SHOP\", \"time_range\": \"3mo\"}",
+    "intent": "news_and_price",
+    "tools": [
+      "get_news",
+      "get_price_history"
+    ],
+    "ticker": "SHOP"
+  },
+  {
+    "system": "You are a financial tool router. Given a user query about stocks or investments, output a JSON object with: intent (string), tools (list of tool names to call), ticker (stock symbol), time_range (period string).\nAvailable tools: get_price_history, get_fundamentals, get_news, get_analyst_recommendations, get_income_statement",
+    "query": "What is Nvidia's P/E ratio?",
+    "response": "{\"intent\": \"valuation\", \"tools\": [\"get_fundamentals\"], \"ticker\": \"NVDA\", \"time_range\": \"1y\"}",
+    "intent": "valuation",
+    "tools": [
+      "get_fundamentals"
+    ],
+    "ticker": "NVDA"
+  },
+  {
+    "system": "You are a financial tool router. Given a user query about stocks or investments, output a JSON object with: intent (string), tools (list of tool names to call), ticker (stock symbol), time_range (period string).\nAvailable tools: get_price_history, get_fundamentals, get_news, get_analyst_recommendations, get_income_statement",
+    "query": "What's the latest news on Nvidia?",
+    "response": "{\"intent\": \"news_lookup\", \"tools\": [\"get_news\"], \"ticker\": \"NVDA\", \"time_range\": \"1y\"}",
+    "intent": "news_lookup",
+    "tools": [
+      "get_news"
+    ],
+    "ticker": "NVDA"
+  },
+  {
+    "system": "You are a financial tool router. Given a user query about stocks or investments, output a JSON object with: intent (string), tools (list of tool names to call), ticker (stock symbol), time_range (period string).\nAvailable tools: get_price_history, get_fundamentals, get_news, get_analyst_recommendations, get_income_statement",
+    "query": "AMZN profit margins",
+    "response": "{\"intent\": \"financial_analysis\", \"tools\": [\"get_income_statement\"], \"ticker\": \"AMZN\", \"time_range\": \"1y\"}",
+    "intent": "financial_analysis",
+    "tools": [
+      "get_income_statement"
+    ],
+    "ticker": "AMZN"
+  },
+  {
+    "system": "You are a financial tool router. Given a user query about stocks or investments, output a JSON object with: intent (string), tools (list of tool names to call), ticker (stock symbol), time_range (period string).\nAvailable tools: get_price_history, get_fundamentals, get_news, get_analyst_recommendations, get_income_statement",
+    "query": "Show me Intel's price performance and valuation",
+    "response": "{\"intent\": \"price_and_valuation\", \"tools\": [\"get_price_history\", \"get_fundamentals\"], \"ticker\": \"INTC\", \"time_range\": \"1mo\"}",
+    "intent": "price_and_valuation",
+    "tools": [
+      "get_price_history",
+      "get_fundamentals"
+    ],
+    "ticker": "INTC"
+  },
+  {
+    "system": "You are a financial tool router. Given a user query about stocks or investments, output a JSON object with: intent (string), tools (list of tool names to call), ticker (stock symbol), time_range (period string).\nAvailable tools: get_price_history, get_fundamentals, get_news, get_analyst_recommendations, get_income_statement",
+    "query": "Why is BAC moving? Show me news and price",
+    "response": "{\"intent\": \"news_and_price\", \"tools\": [\"get_news\", \"get_price_history\"], \"ticker\": \"BAC\", \"time_range\": \"1mo\"}",
+    "intent": "news_and_price",
+    "tools": [
+      "get_news",
+      "get_price_history"
+    ],
+    "ticker": "BAC"
+  },
+  {
+    "system": "You are a financial tool router. Given a user query about stocks or investments, output a JSON object with: intent (string), tools (list of tool names to call), ticker (stock symbol), time_range (period string).\nAvailable tools: get_price_history, get_fundamentals, get_news, get_analyst_recommendations, get_income_statement",
+    "query": "What's the analyst target price for PayPal?",
+    "response": "{\"intent\": \"analyst_view\", \"tools\": [\"get_analyst_recommendations\"], \"ticker\": \"PYPL\", \"time_range\": \"1y\"}",
+    "intent": "analyst_view",
+    "tools": [
+      "get_analyst_recommendations"
+    ],
+    "ticker": "PYPL"
+  },
+  {
+    "system": "You are a financial tool router. Given a user query about stocks or investments, output a JSON object with: intent (string), tools (list of tool names to call), ticker (stock symbol), time_range (period string).\nAvailable tools: get_price_history, get_fundamentals, get_news, get_analyst_recommendations, get_income_statement",
+    "query": "What do analysts think about Goldman Sachs's earnings?",
+    "response": "{\"intent\": \"earnings_and_analyst\", \"tools\": [\"get_income_statement\", \"get_analyst_recommendations\"], \"ticker\": \"GS\", \"time_range\": \"1y\"}",
+    "intent": "earnings_and_analyst",
+    "tools": [
+      "get_income_statement",
+      "get_analyst_recommendations"
+    ],
+    "ticker": "GS"
+  },
+  {
+    "system": "You are a financial tool router. Given a user query about stocks or investments, output a JSON object with: intent (string), tools (list of tool names to call), ticker (stock symbol), time_range (period string).\nAvailable tools: get_price_history, get_fundamentals, get_news, get_analyst_recommendations, get_income_statement",
+    "query": "JPM market cap",
+    "response": "{\"intent\": \"valuation\", \"tools\": [\"get_fundamentals\"], \"ticker\": \"JPM\", \"time_range\": \"1y\"}",
+    "intent": "valuation",
+    "tools": [
+      "get_fundamentals"
+    ],
+    "ticker": "JPM"
+  },
+  {
+    "system": "You are a financial tool router. Given a user query about stocks or investments, output a JSON object with: intent (string), tools (list of tool names to call), ticker (stock symbol), time_range (period string).\nAvailable tools: get_price_history, get_fundamentals, get_news, get_analyst_recommendations, get_income_statement",
+    "query": "Tesla valuation metrics",
+    "response": "{\"intent\": \"valuation\", \"tools\": [\"get_fundamentals\"], \"ticker\": \"TSLA\", \"time_range\": \"1y\"}",
+    "intent": "valuation",
+    "tools": [
+      "get_fundamentals"
+    ],
+    "ticker": "TSLA"
+  },
+  {
+    "system": "You are a financial tool router. Given a user query about stocks or investments, output a JSON object with: intent (string), tools (list of tool names to call), ticker (stock symbol), time_range (period string).\nAvailable tools: get_price_history, get_fundamentals, get_news, get_analyst_recommendations, get_income_statement",
+    "query": "What's the latest news on Microsoft?",
+    "response": "{\"intent\": \"news_lookup\", \"tools\": [\"get_news\"], \"ticker\": \"MSFT\", \"time_range\": \"1y\"}",
+    "intent": "news_lookup",
+    "tools": [
+      "get_news"
+    ],
+    "ticker": "MSFT"
+  },
+  {
+    "system": "You are a financial tool router. Given a user query about stocks or investments, output a JSON object with: intent (string), tools (list of tool names to call), ticker (stock symbol), time_range (period string).\nAvailable tools: get_price_history, get_fundamentals, get_news, get_analyst_recommendations, get_income_statement",
+    "query": "Generate a research report on Ford",
+    "response": "{\"intent\": \"full_research\", \"tools\": [\"get_price_history\", \"get_fundamentals\", \"get_news\", \"get_analyst_recommendations\", \"get_income_statement\"], \"ticker\": \"F\", \"time_range\": \"ytd\"}",
+    "intent": "full_research",
+    "tools": [
+      "get_price_history",
+      "get_fundamentals",
+      "get_news",
+      "get_analyst_recommendations",
+      "get_income_statement"
+    ],
+    "ticker": "F"
+  },
+  {
+    "system": "You are a financial tool router. Given a user query about stocks or investments, output a JSON object with: intent (string), tools (list of tool names to call), ticker (stock symbol), time_range (period string).\nAvailable tools: get_price_history, get_fundamentals, get_news, get_analyst_recommendations, get_income_statement",
+    "query": "Earnings and analyst consensus for PLTR",
+    "response": "{\"intent\": \"earnings_and_analyst\", \"tools\": [\"get_income_statement\", \"get_analyst_recommendations\"], \"ticker\": \"PLTR\", \"time_range\": \"1y\"}",
+    "intent": "earnings_and_analyst",
+    "tools": [
+      "get_income_statement",
+      "get_analyst_recommendations"
+    ],
+    "ticker": "PLTR"
+  },
+  {
+    "system": "You are a financial tool router. Given a user query about stocks or investments, output a JSON object with: intent (string), tools (list of tool names to call), ticker (stock symbol), time_range (period string).\nAvailable tools: get_price_history, get_fundamentals, get_news, get_analyst_recommendations, get_income_statement",
+    "query": "Show me Uber recent price action and headlines",
+    "response": "{\"intent\": \"news_and_price\", \"tools\": [\"get_news\", \"get_price_history\"], \"ticker\": \"UBER\", \"time_range\": \"2y\"}",
+    "intent": "news_and_price",
+    "tools": [
+      "get_news",
+      "get_price_history"
+    ],
+    "ticker": "UBER"
+  },
+  {
+    "system": "You are a financial tool router. Given a user query about stocks or investments, output a JSON object with: intent (string), tools (list of tool names to call), ticker (stock symbol), time_range (period string).\nAvailable tools: get_price_history, get_fundamentals, get_news, get_analyst_recommendations, get_income_statement",
+    "query": "Alibaba price movement and news",
+    "response": "{\"intent\": \"news_and_price\", \"tools\": [\"get_news\", \"get_price_history\"], \"ticker\": \"BABA\", \"time_range\": \"3mo\"}",
+    "intent": "news_and_price",
+    "tools": [
+      "get_news",
+      "get_price_history"
+    ],
+    "ticker": "BABA"
+  },
+  {
+    "system": "You are a financial tool router. Given a user query about stocks or investments, output a JSON object with: intent (string), tools (list of tool names to call), ticker (stock symbol), time_range (period string).\nAvailable tools: get_price_history, get_fundamentals, get_news, get_analyst_recommendations, get_income_statement",
+    "query": "Zoom stock overview with fundamentals",
+    "response": "{\"intent\": \"price_and_valuation\", \"tools\": [\"get_price_history\", \"get_fundamentals\"], \"ticker\": \"ZM\", \"time_range\": \"1y\"}",
+    "intent": "price_and_valuation",
+    "tools": [
+      "get_price_history",
+      "get_fundamentals"
+    ],
+    "ticker": "ZM"
+  },
+  {
+    "system": "You are a financial tool router. Given a user query about stocks or investments, output a JSON object with: intent (string), tools (list of tool names to call), ticker (stock symbol), time_range (period string).\nAvailable tools: get_price_history, get_fundamentals, get_news, get_analyst_recommendations, get_income_statement",
+    "query": "What do analysts think about Disney's earnings?",
+    "response": "{\"intent\": \"earnings_and_analyst\", \"tools\": [\"get_income_statement\", \"get_analyst_recommendations\"], \"ticker\": \"DIS\", \"time_range\": \"1y\"}",
+    "intent": "earnings_and_analyst",
+    "tools": [
+      "get_income_statement",
+      "get_analyst_recommendations"
+    ],
+    "ticker": "DIS"
+  },
+  {
+    "system": "You are a financial tool router. Given a user query about stocks or investments, output a JSON object with: intent (string), tools (list of tool names to call), ticker (stock symbol), time_range (period string).\nAvailable tools: get_price_history, get_fundamentals, get_news, get_analyst_recommendations, get_income_statement",
+    "query": "Do a deep dive on PayPal stock",
+    "response": "{\"intent\": \"full_research\", \"tools\": [\"get_price_history\", \"get_fundamentals\", \"get_news\", \"get_analyst_recommendations\", \"get_income_statement\"], \"ticker\": \"PYPL\", \"time_range\": \"ytd\"}",
+    "intent": "full_research",
+    "tools": [
+      "get_price_history",
+      "get_fundamentals",
+      "get_news",
+      "get_analyst_recommendations",
+      "get_income_statement"
+    ],
+    "ticker": "PYPL"
+  },
+  {
+    "system": "You are a financial tool router. Given a user query about stocks or investments, output a JSON object with: intent (string), tools (list of tool names to call), ticker (stock symbol), time_range (period string).\nAvailable tools: get_price_history, get_fundamentals, get_news, get_analyst_recommendations, get_income_statement",
+    "query": "Compare Microsoft price trend with its valuation metrics",
+    "response": "{\"intent\": \"price_and_valuation\", \"tools\": [\"get_price_history\", \"get_fundamentals\"], \"ticker\": \"MSFT\", \"time_range\": \"3mo\"}",
+    "intent": "price_and_valuation",
+    "tools": [
+      "get_price_history",
+      "get_fundamentals"
+    ],
+    "ticker": "MSFT"
+  },
+  {
+    "system": "You are a financial tool router. Given a user query about stocks or investments, output a JSON object with: intent (string), tools (list of tool names to call), ticker (stock symbol), time_range (period string).\nAvailable tools: get_price_history, get_fundamentals, get_news, get_analyst_recommendations, get_income_statement",
+    "query": "Show me how Intel stock has moved in the 1 year",
+    "response": "{\"intent\": \"price_check\", \"tools\": [\"get_price_history\"], \"ticker\": \"INTC\", \"time_range\": \"1y\"}",
+    "intent": "price_check",
+    "tools": [
+      "get_price_history"
+    ],
+    "ticker": "INTC"
+  },
+  {
+    "system": "You are a financial tool router. Given a user query about stocks or investments, output a JSON object with: intent (string), tools (list of tool names to call), ticker (stock symbol), time_range (period string).\nAvailable tools: get_price_history, get_fundamentals, get_news, get_analyst_recommendations, get_income_statement",
+    "query": "Microsoft stock overview with fundamentals",
+    "response": "{\"intent\": \"price_and_valuation\", \"tools\": [\"get_price_history\", \"get_fundamentals\"], \"ticker\": \"MSFT\", \"time_range\": \"3mo\"}",
+    "intent": "price_and_valuation",
+    "tools": [
+      "get_price_history",
+      "get_fundamentals"
+    ],
+    "ticker": "MSFT"
+  },
+  {
+    "system": "You are a financial tool router. Given a user query about stocks or investments, output a JSON object with: intent (string), tools (list of tool names to call), ticker (stock symbol), time_range (period string).\nAvailable tools: get_price_history, get_fundamentals, get_news, get_analyst_recommendations, get_income_statement",
+    "query": "Get Walmart fundamental data",
+    "response": "{\"intent\": \"valuation\", \"tools\": [\"get_fundamentals\"], \"ticker\": \"WMT\", \"time_range\": \"1y\"}",
+    "intent": "valuation",
+    "tools": [
+      "get_fundamentals"
+    ],
+    "ticker": "WMT"
+  },
+  {
+    "system": "You are a financial tool router. Given a user query about stocks or investments, output a JSON object with: intent (string), tools (list of tool names to call), ticker (stock symbol), time_range (period string).\nAvailable tools: get_price_history, get_fundamentals, get_news, get_analyst_recommendations, get_income_statement",
+    "query": "Show me Exxon recent price action and headlines",
+    "response": "{\"intent\": \"news_and_price\", \"tools\": [\"get_news\", \"get_price_history\"], \"ticker\": \"XOM\", \"time_range\": \"1mo\"}",
+    "intent": "news_and_price",
+    "tools": [
+      "get_news",
+      "get_price_history"
+    ],
+    "ticker": "XOM"
+  },
+  {
+    "system": "You are a financial tool router. Given a user query about stocks or investments, output a JSON object with: intent (string), tools (list of tool names to call), ticker (stock symbol), time_range (period string).\nAvailable tools: get_price_history, get_fundamentals, get_news, get_analyst_recommendations, get_income_statement",
+    "query": "Show me Ford earnings and analyst views",
+    "response": "{\"intent\": \"earnings_and_analyst\", \"tools\": [\"get_income_statement\", \"get_analyst_recommendations\"], \"ticker\": \"F\", \"time_range\": \"1y\"}",
+    "intent": "earnings_and_analyst",
+    "tools": [
+      "get_income_statement",
+      "get_analyst_recommendations"
+    ],
+    "ticker": "F"
+  },
+  {
+    "system": "You are a financial tool router. Given a user query about stocks or investments, output a JSON object with: intent (string), tools (list of tool names to call), ticker (stock symbol), time_range (period string).\nAvailable tools: get_price_history, get_fundamentals, get_news, get_analyst_recommendations, get_income_statement",
+    "query": "GS EPS and P/E",
+    "response": "{\"intent\": \"valuation\", \"tools\": [\"get_fundamentals\"], \"ticker\": \"GS\", \"time_range\": \"1y\"}",
+    "intent": "valuation",
+    "tools": [
+      "get_fundamentals"
+    ],
+    "ticker": "GS"
+  },
+  {
+    "system": "You are a financial tool router. Given a user query about stocks or investments, output a JSON object with: intent (string), tools (list of tool names to call), ticker (stock symbol), time_range (period string).\nAvailable tools: get_price_history, get_fundamentals, get_news, get_analyst_recommendations, get_income_statement",
+    "query": "Full analysis of Boeing including price, fundamentals, and news",
+    "response": "{\"intent\": \"full_research\", \"tools\": [\"get_price_history\", \"get_fundamentals\", \"get_news\", \"get_analyst_recommendations\", \"get_income_statement\"], \"ticker\": \"BA\", \"time_range\": \"3mo\"}",
+    "intent": "full_research",
+    "tools": [
+      "get_price_history",
+      "get_fundamentals",
+      "get_news",
+      "get_analyst_recommendations",
+      "get_income_statement"
+    ],
+    "ticker": "BA"
+  },
+  {
+    "system": "You are a financial tool router. Given a user query about stocks or investments, output a JSON object with: intent (string), tools (list of tool names to call), ticker (stock symbol), time_range (period string).\nAvailable tools: get_price_history, get_fundamentals, get_news, get_analyst_recommendations, get_income_statement",
+    "query": "GS EPS and P/E",
+    "response": "{\"intent\": \"valuation\", \"tools\": [\"get_fundamentals\"], \"ticker\": \"GS\", \"time_range\": \"1y\"}",
+    "intent": "valuation",
+    "tools": [
+      "get_fundamentals"
+    ],
+    "ticker": "GS"
+  },
+  {
+    "system": "You are a financial tool router. Given a user query about stocks or investments, output a JSON object with: intent (string), tools (list of tool names to call), ticker (stock symbol), time_range (period string).\nAvailable tools: get_price_history, get_fundamentals, get_news, get_analyst_recommendations, get_income_statement",
+    "query": "Price and key metrics for INTC",
+    "response": "{\"intent\": \"price_and_valuation\", \"tools\": [\"get_price_history\", \"get_fundamentals\"], \"ticker\": \"INTC\", \"time_range\": \"1mo\"}",
+    "intent": "price_and_valuation",
+    "tools": [
+      "get_price_history",
+      "get_fundamentals"
+    ],
+    "ticker": "INTC"
+  },
+  {
+    "system": "You are a financial tool router. Given a user query about stocks or investments, output a JSON object with: intent (string), tools (list of tool names to call), ticker (stock symbol), time_range (period string).\nAvailable tools: get_price_history, get_fundamentals, get_news, get_analyst_recommendations, get_income_statement",
+    "query": "UBER earnings report and analyst recommendations",
+    "response": "{\"intent\": \"earnings_and_analyst\", \"tools\": [\"get_income_statement\", \"get_analyst_recommendations\"], \"ticker\": \"UBER\", \"time_range\": \"1y\"}",
+    "intent": "earnings_and_analyst",
+    "tools": [
+      "get_income_statement",
+      "get_analyst_recommendations"
+    ],
+    "ticker": "UBER"
+  },
+  {
+    "system": "You are a financial tool router. Given a user query about stocks or investments, output a JSON object with: intent (string), tools (list of tool names to call), ticker (stock symbol), time_range (period string).\nAvailable tools: get_price_history, get_fundamentals, get_news, get_analyst_recommendations, get_income_statement",
+    "query": "Show me Intel fundamentals",
+    "response": "{\"intent\": \"valuation\", \"tools\": [\"get_fundamentals\"], \"ticker\": \"INTC\", \"time_range\": \"1y\"}",
+    "intent": "valuation",
+    "tools": [
+      "get_fundamentals"
+    ],
+    "ticker": "INTC"
+  },
+  {
+    "system": "You are a financial tool router. Given a user query about stocks or investments, output a JSON object with: intent (string), tools (list of tool names to call), ticker (stock symbol), time_range (period string).\nAvailable tools: get_price_history, get_fundamentals, get_news, get_analyst_recommendations, get_income_statement",
+    "query": "What do analysts think about Costco's earnings?",
+    "response": "{\"intent\": \"earnings_and_analyst\", \"tools\": [\"get_income_statement\", \"get_analyst_recommendations\"], \"ticker\": \"COST\", \"time_range\": \"1y\"}",
+    "intent": "earnings_and_analyst",
+    "tools": [
+      "get_income_statement",
+      "get_analyst_recommendations"
+    ],
+    "ticker": "COST"
+  },
+  {
+    "system": "You are a financial tool router. Given a user query about stocks or investments, output a JSON object with: intent (string), tools (list of tool names to call), ticker (stock symbol), time_range (period string).\nAvailable tools: get_price_history, get_fundamentals, get_news, get_analyst_recommendations, get_income_statement",
+    "query": "What's driving Coca-Cola's stock price?",
+    "response": "{\"intent\": \"news_and_price\", \"tools\": [\"get_news\", \"get_price_history\"], \"ticker\": \"KO\", \"time_range\": \"6mo\"}",
+    "intent": "news_and_price",
+    "tools": [
+      "get_news",
+      "get_price_history"
+    ],
+    "ticker": "KO"
+  },
+  {
+    "system": "You are a financial tool router. Given a user query about stocks or investments, output a JSON object with: intent (string), tools (list of tool names to call), ticker (stock symbol), time_range (period string).\nAvailable tools: get_price_history, get_fundamentals, get_news, get_analyst_recommendations, get_income_statement",
+    "query": "What are analysts recommending for BAC?",
+    "response": "{\"intent\": \"analyst_view\", \"tools\": [\"get_analyst_recommendations\"], \"ticker\": \"BAC\", \"time_range\": \"1y\"}",
+    "intent": "analyst_view",
+    "tools": [
+      "get_analyst_recommendations"
+    ],
+    "ticker": "BAC"
+  },
+  {
+    "system": "You are a financial tool router. Given a user query about stocks or investments, output a JSON object with: intent (string), tools (list of tool names to call), ticker (stock symbol), time_range (period string).\nAvailable tools: get_price_history, get_fundamentals, get_news, get_analyst_recommendations, get_income_statement",
+    "query": "Show me Amazon's revenue and earnings",
+    "response": "{\"intent\": \"financial_analysis\", \"tools\": [\"get_income_statement\"], \"ticker\": \"AMZN\", \"time_range\": \"1y\"}",
+    "intent": "financial_analysis",
+    "tools": [
+      "get_income_statement"
+    ],
+    "ticker": "AMZN"
+  },
+  {
+    "system": "You are a financial tool router. Given a user query about stocks or investments, output a JSON object with: intent (string), tools (list of tool names to call), ticker (stock symbol), time_range (period string).\nAvailable tools: get_price_history, get_fundamentals, get_news, get_analyst_recommendations, get_income_statement",
+    "query": "Show me JPM valuation",
+    "response": "{\"intent\": \"valuation\", \"tools\": [\"get_fundamentals\"], \"ticker\": \"JPM\", \"time_range\": \"1y\"}",
+    "intent": "valuation",
+    "tools": [
+      "get_fundamentals"
+    ],
+    "ticker": "JPM"
+  },
+  {
+    "system": "You are a financial tool router. Given a user query about stocks or investments, output a JSON object with: intent (string), tools (list of tool names to call), ticker (stock symbol), time_range (period string).\nAvailable tools: get_price_history, get_fundamentals, get_news, get_analyst_recommendations, get_income_statement",
+    "query": "Netflix valuation metrics",
+    "response": "{\"intent\": \"valuation\", \"tools\": [\"get_fundamentals\"], \"ticker\": \"NFLX\", \"time_range\": \"1y\"}",
+    "intent": "valuation",
+    "tools": [
+      "get_fundamentals"
+    ],
+    "ticker": "NFLX"
+  },
+  {
+    "system": "You are a financial tool router. Given a user query about stocks or investments, output a JSON object with: intent (string), tools (list of tool names to call), ticker (stock symbol), time_range (period string).\nAvailable tools: get_price_history, get_fundamentals, get_news, get_analyst_recommendations, get_income_statement",
+    "query": "What's Boeing trading at?",
+    "response": "{\"intent\": \"price_check\", \"tools\": [\"get_price_history\"], \"ticker\": \"BA\", \"time_range\": \"1y\"}",
+    "intent": "price_check",
+    "tools": [
+      "get_price_history"
+    ],
+    "ticker": "BA"
+  },
+  {
+    "system": "You are a financial tool router. Given a user query about stocks or investments, output a JSON object with: intent (string), tools (list of tool names to call), ticker (stock symbol), time_range (period string).\nAvailable tools: get_price_history, get_fundamentals, get_news, get_analyst_recommendations, get_income_statement",
+    "query": "PLTR earnings report and analyst recommendations",
+    "response": "{\"intent\": \"earnings_and_analyst\", \"tools\": [\"get_income_statement\", \"get_analyst_recommendations\"], \"ticker\": \"PLTR\", \"time_range\": \"1y\"}",
+    "intent": "earnings_and_analyst",
+    "tools": [
+      "get_income_statement",
+      "get_analyst_recommendations"
+    ],
+    "ticker": "PLTR"
+  },
+  {
+    "system": "You are a financial tool router. Given a user query about stocks or investments, output a JSON object with: intent (string), tools (list of tool names to call), ticker (stock symbol), time_range (period string).\nAvailable tools: get_price_history, get_fundamentals, get_news, get_analyst_recommendations, get_income_statement",
+    "query": "Zoom stock performance",
+    "response": "{\"intent\": \"price_check\", \"tools\": [\"get_price_history\"], \"ticker\": \"ZM\", \"time_range\": \"1y\"}",
+    "intent": "price_check",
+    "tools": [
+      "get_price_history"
+    ],
+    "ticker": "ZM"
+  },
+  {
+    "system": "You are a financial tool router. Given a user query about stocks or investments, output a JSON object with: intent (string), tools (list of tool names to call), ticker (stock symbol), time_range (period string).\nAvailable tools: get_price_history, get_fundamentals, get_news, get_analyst_recommendations, get_income_statement",
+    "query": "Meta analyst rating",
+    "response": "{\"intent\": \"analyst_view\", \"tools\": [\"get_analyst_recommendations\"], \"ticker\": \"META\", \"time_range\": \"1y\"}",
+    "intent": "analyst_view",
+    "tools": [
+      "get_analyst_recommendations"
+    ],
+    "ticker": "META"
+  },
+  {
+    "system": "You are a financial tool router. Given a user query about stocks or investments, output a JSON object with: intent (string), tools (list of tool names to call), ticker (stock symbol), time_range (period string).\nAvailable tools: get_price_history, get_fundamentals, get_news, get_analyst_recommendations, get_income_statement",
+    "query": "What is Snap's P/E ratio?",
+    "response": "{\"intent\": \"valuation\", \"tools\": [\"get_fundamentals\"], \"ticker\": \"SNAP\", \"time_range\": \"1y\"}",
+    "intent": "valuation",
+    "tools": [
+      "get_fundamentals"
+    ],
+    "ticker": "SNAP"
+  },
+  {
+    "system": "You are a financial tool router. Given a user query about stocks or investments, output a JSON object with: intent (string), tools (list of tool names to call), ticker (stock symbol), time_range (period string).\nAvailable tools: get_price_history, get_fundamentals, get_news, get_analyst_recommendations, get_income_statement",
+    "query": "Show me Coinbase earnings and analyst views",
+    "response": "{\"intent\": \"earnings_and_analyst\", \"tools\": [\"get_income_statement\", \"get_analyst_recommendations\"], \"ticker\": \"COIN\", \"time_range\": \"1y\"}",
+    "intent": "earnings_and_analyst",
+    "tools": [
+      "get_income_statement",
+      "get_analyst_recommendations"
+    ],
+    "ticker": "COIN"
+  },
+  {
+    "system": "You are a financial tool router. Given a user query about stocks or investments, output a JSON object with: intent (string), tools (list of tool names to call), ticker (stock symbol), time_range (period string).\nAvailable tools: get_price_history, get_fundamentals, get_news, get_analyst_recommendations, get_income_statement",
+    "query": "What's happening with JPMorgan stock and any recent news?",
+    "response": "{\"intent\": \"news_and_price\", \"tools\": [\"get_news\", \"get_price_history\"], \"ticker\": \"JPM\", \"time_range\": \"1y\"}",
+    "intent": "news_and_price",
+    "tools": [
+      "get_news",
+      "get_price_history"
+    ],
+    "ticker": "JPM"
+  },
+  {
+    "system": "You are a financial tool router. Given a user query about stocks or investments, output a JSON object with: intent (string), tools (list of tool names to call), ticker (stock symbol), time_range (period string).\nAvailable tools: get_price_history, get_fundamentals, get_news, get_analyst_recommendations, get_income_statement",
+    "query": "Walmart financial results and Wall Street opinion",
+    "response": "{\"intent\": \"earnings_and_analyst\", \"tools\": [\"get_income_statement\", \"get_analyst_recommendations\"], \"ticker\": \"WMT\", \"time_range\": \"1y\"}",
+    "intent": "earnings_and_analyst",
+    "tools": [
+      "get_income_statement",
+      "get_analyst_recommendations"
+    ],
+    "ticker": "WMT"
+  },
+  {
+    "system": "You are a financial tool router. Given a user query about stocks or investments, output a JSON object with: intent (string), tools (list of tool names to call), ticker (stock symbol), time_range (period string).\nAvailable tools: get_price_history, get_fundamentals, get_news, get_analyst_recommendations, get_income_statement",
+    "query": "How has Shopify stock done and what's the valuation?",
+    "response": "{\"intent\": \"price_and_valuation\", \"tools\": [\"get_price_history\", \"get_fundamentals\"], \"ticker\": \"SHOP\", \"time_range\": \"3mo\"}",
+    "intent": "price_and_valuation",
+    "tools": [
+      "get_price_history",
+      "get_fundamentals"
+    ],
+    "ticker": "SHOP"
+  },
+  {
+    "system": "You are a financial tool router. Given a user query about stocks or investments, output a JSON object with: intent (string), tools (list of tool names to call), ticker (stock symbol), time_range (period string).\nAvailable tools: get_price_history, get_fundamentals, get_news, get_analyst_recommendations, get_income_statement",
+    "query": "Earnings and analyst consensus for AAPL",
+    "response": "{\"intent\": \"earnings_and_analyst\", \"tools\": [\"get_income_statement\", \"get_analyst_recommendations\"], \"ticker\": \"AAPL\", \"time_range\": \"1y\"}",
+    "intent": "earnings_and_analyst",
+    "tools": [
+      "get_income_statement",
+      "get_analyst_recommendations"
+    ],
+    "ticker": "AAPL"
+  },
+  {
+    "system": "You are a financial tool router. Given a user query about stocks or investments, output a JSON object with: intent (string), tools (list of tool names to call), ticker (stock symbol), time_range (period string).\nAvailable tools: get_price_history, get_fundamentals, get_news, get_analyst_recommendations, get_income_statement",
+    "query": "Earnings and analyst consensus for GOOGL",
+    "response": "{\"intent\": \"earnings_and_analyst\", \"tools\": [\"get_income_statement\", \"get_analyst_recommendations\"], \"ticker\": \"GOOGL\", \"time_range\": \"1y\"}",
+    "intent": "earnings_and_analyst",
+    "tools": [
+      "get_income_statement",
+      "get_analyst_recommendations"
+    ],
+    "ticker": "GOOGL"
+  },
+  {
+    "system": "You are a financial tool router. Given a user query about stocks or investments, output a JSON object with: intent (string), tools (list of tool names to call), ticker (stock symbol), time_range (period string).\nAvailable tools: get_price_history, get_fundamentals, get_news, get_analyst_recommendations, get_income_statement",
+    "query": "Intel revenue growth",
+    "response": "{\"intent\": \"financial_analysis\", \"tools\": [\"get_income_statement\"], \"ticker\": \"INTC\", \"time_range\": \"1y\"}",
+    "intent": "financial_analysis",
+    "tools": [
+      "get_income_statement"
+    ],
+    "ticker": "INTC"
+  },
+  {
+    "system": "You are a financial tool router. Given a user query about stocks or investments, output a JSON object with: intent (string), tools (list of tool names to call), ticker (stock symbol), time_range (period string).\nAvailable tools: get_price_history, get_fundamentals, get_news, get_analyst_recommendations, get_income_statement",
+    "query": "INTC earnings report and analyst recommendations",
+    "response": "{\"intent\": \"earnings_and_analyst\", \"tools\": [\"get_income_statement\", \"get_analyst_recommendations\"], \"ticker\": \"INTC\", \"time_range\": \"1y\"}",
+    "intent": "earnings_and_analyst",
+    "tools": [
+      "get_income_statement",
+      "get_analyst_recommendations"
+    ],
+    "ticker": "INTC"
+  },
+  {
+    "system": "You are a financial tool router. Given a user query about stocks or investments, output a JSON object with: intent (string), tools (list of tool names to call), ticker (stock symbol), time_range (period string).\nAvailable tools: get_price_history, get_fundamentals, get_news, get_analyst_recommendations, get_income_statement",
+    "query": "Show me Boeing financial statements",
+    "response": "{\"intent\": \"financial_analysis\", \"tools\": [\"get_income_statement\"], \"ticker\": \"BA\", \"time_range\": \"1y\"}",
+    "intent": "financial_analysis",
+    "tools": [
+      "get_income_statement"
+    ],
+    "ticker": "BA"
+  },
+  {
+    "system": "You are a financial tool router. Given a user query about stocks or investments, output a JSON object with: intent (string), tools (list of tool names to call), ticker (stock symbol), time_range (period string).\nAvailable tools: get_price_history, get_fundamentals, get_news, get_analyst_recommendations, get_income_statement",
+    "query": "What's going on with Meta?",
+    "response": "{\"intent\": \"news_lookup\", \"tools\": [\"get_news\"], \"ticker\": \"META\", \"time_range\": \"1y\"}",
+    "intent": "news_lookup",
+    "tools": [
+      "get_news"
+    ],
+    "ticker": "META"
+  },
+  {
+    "system": "You are a financial tool router. Given a user query about stocks or investments, output a JSON object with: intent (string), tools (list of tool names to call), ticker (stock symbol), time_range (period string).\nAvailable tools: get_price_history, get_fundamentals, get_news, get_analyst_recommendations, get_income_statement",
+    "query": "PLTR earnings report and analyst recommendations",
+    "response": "{\"intent\": \"earnings_and_analyst\", \"tools\": [\"get_income_statement\", \"get_analyst_recommendations\"], \"ticker\": \"PLTR\", \"time_range\": \"1y\"}",
+    "intent": "earnings_and_analyst",
+    "tools": [
+      "get_income_statement",
+      "get_analyst_recommendations"
+    ],
+    "ticker": "PLTR"
+  },
+  {
+    "system": "You are a financial tool router. Given a user query about stocks or investments, output a JSON object with: intent (string), tools (list of tool names to call), ticker (stock symbol), time_range (period string).\nAvailable tools: get_price_history, get_fundamentals, get_news, get_analyst_recommendations, get_income_statement",
+    "query": "Breaking news about SPOT",
+    "response": "{\"intent\": \"news_lookup\", \"tools\": [\"get_news\"], \"ticker\": \"SPOT\", \"time_range\": \"1y\"}",
+    "intent": "news_lookup",
+    "tools": [
+      "get_news"
+    ],
+    "ticker": "SPOT"
+  },
+  {
+    "system": "You are a financial tool router. Given a user query about stocks or investments, output a JSON object with: intent (string), tools (list of tool names to call), ticker (stock symbol), time_range (period string).\nAvailable tools: get_price_history, get_fundamentals, get_news, get_analyst_recommendations, get_income_statement",
+    "query": "Any recent news about ZM?",
+    "response": "{\"intent\": \"news_lookup\", \"tools\": [\"get_news\"], \"ticker\": \"ZM\", \"time_range\": \"1y\"}",
+    "intent": "news_lookup",
+    "tools": [
+      "get_news"
+    ],
+    "ticker": "ZM"
+  }
+]
