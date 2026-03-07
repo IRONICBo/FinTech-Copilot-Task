@@ -1,0 +1,20 @@
+{
+  "zero_shot": {
+    "valid_json_rate": 1.0,
+    "tool_accuracy": 0.335,
+    "ticker_accuracy": 0.71,
+    "intent_accuracy": 0.0
+  },
+  "fine_tuned": {
+    "valid_json_rate": 1.0,
+    "tool_accuracy": 1.0,
+    "ticker_accuracy": 1.0,
+    "intent_accuracy": 1.0
+  },
+  "improvement": {
+    "valid_json_rate": 0.0,
+    "tool_accuracy": 0.665,
+    "ticker_accuracy": 0.29000000000000004,
+    "intent_accuracy": 1.0
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "model": "Qwen/Qwen2.5-0.5B-Instruct",
+  "training_loss": 0.07050113931298256,
+  "eval_loss": 0.021216440945863724,
+  "runtime_seconds": 225.5092,
+  "total_params": 494032768,
+  "trainable_params": 1081344,
+  "trainable_pct": 0.21888102774591664,
+  "epochs": 2,
+  "lora_r": 16,
+  "lora_alpha": 32,
+  "train_samples": 800,
+  "test_samples": 200,
+  "device": "mps"
+}

@@ -1,0 +1,1067 @@
+{
+  "zero_shot_examples": [
+    {
+      "query": "Complete Palantir stock analysis",
+      "expected": {
+        "intent": "full_research",
+        "tools": [
+          "get_price_history",
+          "get_fundamentals",
+          "get_news",
+          "get_analyst_recommendations",
+          "get_income_statement"
+        ],
+        "ticker": "PLTR",
+        "time_range": "ytd"
+      },
+      "predicted": {
+        "intent": "complete stock analysis",
+        "tools": [
+          "get_price_history",
+          "get_fundamentals"
+        ],
+        "ticker": "PALANTIR",
+        "time_range": "1day"
+      },
+      "raw": "{\n  \"intent\": \"complete stock analysis\",\n  \"tools\": [\"get_price_history\", \"get_fundamentals\"],\n  \"ticker\": \"PALANTIR\",\n  \"time_range\": \"1day\"\n}<|im_end|>",
+      "valid_json": true,
+      "tools_match": false,
+      "ticker_match": false,
+      "intent_match": false
+    },
+    {
+      "query": "Show me Bank of America recent price action and headlines",
+      "expected": {
+        "intent": "news_and_price",
+        "tools": [
+          "get_news",
+          "get_price_history"
+        ],
+        "ticker": "BAC",
+        "time_range": "3mo"
+      },
+      "predicted": {
+        "intent": "show",
+        "tools": [
+          "get_price_history",
+          "get_news"
+        ],
+        "ticker": "BAC",
+        "time_range": "1day"
+      },
+      "raw": "{\n  \"intent\": \"show\",\n  \"tools\": [\"get_price_history\", \"get_news\"],\n  \"ticker\": \"BAC\",\n  \"time_range\": \"1day\"\n}<|im_end|>",
+      "valid_json": true,
+      "tools_match": true,
+      "ticker_match": true,
+      "intent_match": false
+    },
+    {
+      "query": "Give me a full research report on Bank of America",
+      "expected": {
+        "intent": "full_research",
+        "tools": [
+          "get_price_history",
+          "get_fundamentals",
+          "get_news",
+          "get_analyst_recommendations",
+          "get_income_statement"
+        ],
+        "ticker": "BAC",
+        "time_range": "1y"
+      },
+      "predicted": {
+        "intent": "research",
+        "tools": [
+          "get_news",
+          "get_fundamentals"
+        ],
+        "ticker": "BAC",
+        "time_range": "all"
+      },
+      "raw": "{\n  \"intent\": \"research\",\n  \"tools\": [\"get_news\", \"get_fundamentals\"],\n  \"ticker\": \"BAC\",\n  \"time_range\": \"all\"\n}<|im_end|>",
+      "valid_json": true,
+      "tools_match": false,
+      "ticker_match": true,
+      "intent_match": false
+    },
+    {
+      "query": "How has Costco stock done and what's the valuation?",
+      "expected": {
+        "intent": "price_and_valuation",
+        "tools": [
+          "get_price_history",
+          "get_fundamentals"
+        ],
+        "ticker": "COST",
+        "time_range": "6mo"
+      },
+      "predicted": {
+        "intent": "Investigate",
+        "tools": [
+          "get_price_history",
+          "get_news"
+        ],
+        "ticker": "CLX",
+        "time_range": "1day"
+      },
+      "raw": "{\n  \"intent\": \"Investigate\",\n  \"tools\": [\"get_price_history\", \"get_news\"],\n  \"ticker\": \"CLX\",\n  \"time_range\": \"1day\"\n}<|im_end|>",
+      "valid_json": true,
+      "tools_match": false,
+      "ticker_match": false,
+      "intent_match": false
+    },
+    {
+      "query": "Boeing analyst rating",
+      "expected": {
+        "intent": "analyst_view",
+        "tools": [
+          "get_analyst_recommendations"
+        ],
+        "ticker": "BA",
+        "time_range": "1y"
+      },
+      "predicted": {
+        "intent": "Investment",
+        "tools": [
+          "get_analyst_recommendations"
+        ],
+        "ticker": "BA",
+        "time_range": "1day"
+      },
+      "raw": "{\n  \"intent\": \"Investment\",\n  \"tools\": [\"get_analyst_recommendations\"],\n  \"ticker\": \"BA\",\n  \"time_range\": \"1day\"\n}<|im_end|>",
+      "valid_json": true,
+      "tools_match": true,
+      "ticker_match": true,
+      "intent_match": false
+    },
+    {
+      "query": "Comprehensive analysis of XOM",
+      "expected": {
+        "intent": "full_research",
+        "tools": [
+          "get_price_history",
+          "get_fundamentals",
+          "get_news",
+          "get_analyst_recommendations",
+          "get_income_statement"
+        ],
+        "ticker": "XOM",
+        "time_range": "ytd"
+      },
+      "predicted": {
+        "intent": "Investment Analysis",
+        "tools": [
+          "get_price_history",
+          "get_fundamentals"
+        ],
+        "ticker": "XOM",
+        "time_range": "1day"
+      },
+      "raw": "{\n  \"intent\": \"Investment Analysis\",\n  \"tools\": [\"get_price_history\", \"get_fundamentals\"],\n  \"ticker\": \"XOM\",\n  \"time_range\": \"1day\"\n}<|im_end|>",
+      "valid_json": true,
+      "tools_match": false,
+      "ticker_match": true,
+      "intent_match": false
+    },
+    {
+      "query": "BABA news and stock performance",
+      "expected": {
+        "intent": "news_and_price",
+        "tools": [
+          "get_news",
+          "get_price_history"
+        ],
+        "ticker": "BABA",
+        "time_range": "1mo"
+      },
+      "predicted": {
+        "intent": "investigate",
+        "tools": [
+          "get_news",
+          "get_stock"
+        ],
+        "ticker": "BABA",
+        "time_range": "1day"
+      },
+      "raw": "{\n  \"intent\": \"investigate\",\n  \"tools\": [\"get_news\", \"get_stock\"],\n  \"ticker\": \"BABA\",\n  \"time_range\": \"1day\"\n}<|im_end|>",
+      "valid_json": true,
+      "tools_match": false,
+      "ticker_match": true,
+      "intent_match": false
+    },
+    {
+      "query": "What's going on with Tesla?",
+      "expected": {
+        "intent": "news_lookup",
+        "tools": [
+          "get_news"
+        ],
+        "ticker": "TSLA",
+        "time_range": "1y"
+      },
+      "predicted": {
+        "intent": "Investigate",
+        "tools": [
+          "get_price_history",
+          "get_fundamentals"
+        ],
+        "ticker": "TSLA",
+        "time_range": "1day"
+      },
+      "raw": "{\n  \"intent\": \"Investigate\",\n  \"tools\": [\"get_price_history\", \"get_fundamentals\"],\n  \"ticker\": \"TSLA\",\n  \"time_range\": \"1day\"\n}<|im_end|>",
+      "valid_json": true,
+      "tools_match": false,
+      "ticker_match": true,
+      "intent_match": false
+    },
+    {
+      "query": "PLTR earnings report and analyst recommendations",
+      "expected": {
+        "intent": "earnings_and_analyst",
+        "tools": [
+          "get_income_statement",
+          "get_analyst_recommendations"
+        ],
+        "ticker": "PLTR",
+        "time_range": "1y"
+      },
+      "predicted": {
+        "intent": "Investigate stock performance",
+        "tools": [
+          "get_price_history",
+          "get_news"
+        ],
+        "ticker": "PLTR",
+        "time_range": "1day"
+      },
+      "raw": "{\n  \"intent\": \"Investigate stock performance\",\n  \"tools\": [\"get_price_history\", \"get_news\"],\n  \"ticker\": \"PLTR\",\n  \"time_range\": \"1day\"\n}<|im_end|>",
+      "valid_json": true,
+      "tools_match": false,
+      "ticker_match": true,
+      "intent_match": false
+    },
+    {
+      "query": "Pfizer stock price and fundamentals",
+      "expected": {
+        "intent": "price_and_valuation",
+        "tools": [
+          "get_price_history",
+          "get_fundamentals"
+        ],
+        "ticker": "PFE",
+        "time_range": "1y"
+      },
+      "predicted": {
+        "intent": "Investigate",
+        "tools": [
+          "get_price_history",
+          "get_fundamentals"
+        ],
+        "ticker": "PFE",
+        "time_range": "1day"
+      },
+      "raw": "{\n  \"intent\": \"Investigate\",\n  \"tools\": [\"get_price_history\", \"get_fundamentals\"],\n  \"ticker\": \"PFE\",\n  \"time_range\": \"1day\"\n}<|im_end|>",
+      "valid_json": true,
+      "tools_match": true,
+      "ticker_match": true,
+      "intent_match": false
+    },
+    {
+      "query": "Do a deep dive on Alibaba stock",
+      "expected": {
+        "intent": "full_research",
+        "tools": [
+          "get_price_history",
+          "get_fundamentals",
+          "get_news",
+          "get_analyst_recommendations",
+          "get_income_statement"
+        ],
+        "ticker": "BABA",
+        "time_range": "2y"
+      },
+      "predicted": {
+        "intent": "invest",
+        "tools": [
+          "get_price_history",
+          "get_fundamentals"
+        ],
+        "ticker": "BYI",
+        "time_range": "1day"
+      },
+      "raw": "{\n  \"intent\": \"invest\",\n  \"tools\": [\"get_price_history\", \"get_fundamentals\"],\n  \"ticker\": \"BYI\",\n  \"time_range\": \"1day\"\n}<|im_end|>",
+      "valid_json": true,
+      "tools_match": false,
+      "ticker_match": false,
+      "intent_match": false
+    },
+    {
+      "query": "Full analysis of Google including price, fundamentals, and news",
+      "expected": {
+        "intent": "full_research",
+        "tools": [
+          "get_price_history",
+          "get_fundamentals",
+          "get_news",
+          "get_analyst_recommendations",
+          "get_income_statement"
+        ],
+        "ticker": "GOOGL",
+        "time_range": "1mo"
+      },
+      "predicted": {
+        "intent": "analyze stock performance",
+        "tools": [
+          "get_price_history",
+          "get_fundamentals"
+        ],
+        "ticker": "GOOGL",
+        "time_range": "1day"
+      },
+      "raw": "{\n  \"intent\": \"analyze stock performance\",\n  \"tools\": [\"get_price_history\", \"get_fundamentals\"],\n  \"ticker\": \"GOOGL\",\n  \"time_range\": \"1day\"\n}<|im_end|>",
+      "valid_json": true,
+      "tools_match": false,
+      "ticker_match": true,
+      "intent_match": false
+    },
+    {
+      "query": "WMT news and stock performance",
+      "expected": {
+        "intent": "news_and_price",
+        "tools": [
+          "get_news",
+          "get_price_history"
+        ],
+        "ticker": "WMT",
+        "time_range": "1mo"
+      },
+      "predicted": {
+        "intent": "investigate",
+        "tools": [
+          "get_news",
+          "get_price_history"
+        ],
+        "ticker": "WMT",
+        "time_range": "1day"
+      },
+      "raw": "{\n  \"intent\": \"investigate\",\n  \"tools\": [\"get_news\", \"get_price_history\"],\n  \"ticker\": \"WMT\",\n  \"time_range\": \"1day\"\n}<|im_end|>",
+      "valid_json": true,
+      "tools_match": true,
+      "ticker_match": true,
+      "intent_match": false
+    },
+    {
+      "query": "Get Zoom fundamental data",
+      "expected": {
+        "intent": "valuation",
+        "tools": [
+          "get_fundamentals"
+        ],
+        "ticker": "ZM",
+        "time_range": "1y"
+      },
+      "predicted": {
+        "intent": "get_stock",
+        "tools": [
+          "get_fundamentals"
+        ],
+        "ticker": "ZOMO",
+        "time_range": "1day"
+      },
+      "raw": "{\n  \"intent\": \"get_stock\",\n  \"tools\": [\"get_fundamentals\"],\n  \"ticker\": \"ZOMO\",\n  \"time_range\": \"1day\"\n}<|im_end|>",
+      "valid_json": true,
+      "tools_match": true,
+      "ticker_match": false,
+      "intent_match": false
+    },
+    {
+      "query": "WMT profit margins",
+      "expected": {
+        "intent": "financial_analysis",
+        "tools": [
+          "get_income_statement"
+        ],
+        "ticker": "WMT",
+        "time_range": "1y"
+      },
+      "predicted": {
+        "intent": "Investment",
+        "tools": [
+          "get_price_history",
+          "get_news"
+        ],
+        "ticker": "WMT",
+        "time_range": "1day"
+      },
+      "raw": "{\n  \"intent\": \"Investment\",\n  \"tools\": [\"get_price_history\", \"get_news\"],\n  \"ticker\": \"WMT\",\n  \"time_range\": \"1day\"\n}<|im_end|>",
+      "valid_json": true,
+      "tools_match": false,
+      "ticker_match": true,
+      "intent_match": false
+    },
+    {
+      "query": "Microsoft price history 6mo",
+      "expected": {
+        "intent": "price_check",
+        "tools": [
+          "get_price_history"
+        ],
+        "ticker": "MSFT",
+        "time_range": "6mo"
+      },
+      "predicted": {
+        "intent": "Get stock price history",
+        "tools": [
+          "get_price_history"
+        ],
+        "ticker": "MSFT",
+        "time_range": "6mo"
+      },
+      "raw": "{\n  \"intent\": \"Get stock price history\",\n  \"tools\": [\"get_price_history\"],\n  \"ticker\": \"MSFT\",\n  \"time_range\": \"6mo\"\n}<|im_end|>",
+      "valid_json": true,
+      "tools_match": true,
+      "ticker_match": true,
+      "intent_match": false
+    },
+    {
+      "query": "Is NVDA a buy or sell?",
+      "expected": {
+        "intent": "analyst_view",
+        "tools": [
+          "get_analyst_recommendations"
+        ],
+        "ticker": "NVDA",
+        "time_range": "1y"
+      },
+      "predicted": {
+        "intent": "predict",
+        "tools": [
+          "get_analyst_recommendations",
+          "get_news"
+        ],
+        "ticker": "NVDA",
+        "time_range": "1day"
+      },
+      "raw": "{\n  \"intent\": \"predict\",\n  \"tools\": [\"get_analyst_recommendations\", \"get_news\"],\n  \"ticker\": \"NVDA\",\n  \"time_range\": \"1day\"\n}<|im_end|>",
+      "valid_json": true,
+      "tools_match": false,
+      "ticker_match": true,
+      "intent_match": false
+    },
+    {
+      "query": "Ford price movement and news",
+      "expected": {
+        "intent": "news_and_price",
+        "tools": [
+          "get_news",
+          "get_price_history"
+        ],
+        "ticker": "F",
+        "time_range": "6mo"
+      },
+      "predicted": {
+        "intent": "Investment",
+        "tools": [
+          "get_price_history",
+          "get_news"
+        ],
+        "ticker": "",
+        "time_range": "1day"
+      },
+      "raw": "{\n  \"intent\": \"Investment\",\n  \"tools\": [\"get_price_history\", \"get_news\"],\n  \"ticker\": \"\",\n  \"time_range\": \"1day\"\n}<|im_end|>",
+      "valid_json": true,
+      "tools_match": true,
+      "ticker_match": false,
+      "intent_match": false
+    },
+    {
+      "query": "Any catalysts for Google?",
+      "expected": {
+        "intent": "news_lookup",
+        "tools": [
+          "get_news"
+        ],
+        "ticker": "GOOGL",
+        "time_range": "1y"
+      },
+      "predicted": {
+        "intent": "investigate",
+        "tools": [
+          "get_news",
+          "get_fundamentals"
+        ],
+        "ticker": "GOOGL",
+        "time_range": "1day"
+      },
+      "raw": "{\n  \"intent\": \"investigate\",\n  \"tools\": [\"get_news\", \"get_fundamentals\"],\n  \"ticker\": \"GOOGL\",\n  \"time_range\": \"1day\"\n}<|im_end|>",
+      "valid_json": true,
+      "tools_match": false,
+      "ticker_match": true,
+      "intent_match": false
+    },
+    {
+      "query": "WMT earnings report and analyst recommendations",
+      "expected": {
+        "intent": "earnings_and_analyst",
+        "tools": [
+          "get_income_statement",
+          "get_analyst_recommendations"
+        ],
+        "ticker": "WMT",
+        "time_range": "1y"
+      },
+      "predicted": {
+        "intent": "Investigate",
+        "tools": [
+          "get_price_history",
+          "get_news"
+        ],
+        "ticker": "WMT",
+        "time_range": "1day"
+      },
+      "raw": "{\n  \"intent\": \"Investigate\",\n  \"tools\": [\"get_price_history\", \"get_news\"],\n  \"ticker\": \"WMT\",\n  \"time_range\": \"1day\"\n}<|im_end|>",
+      "valid_json": true,
+      "tools_match": false,
+      "ticker_match": true,
+      "intent_match": false
+    }
+  ],
+  "fine_tuned_examples": [
+    {
+      "query": "Complete Palantir stock analysis",
+      "expected": {
+        "intent": "full_research",
+        "tools": [
+          "get_price_history",
+          "get_fundamentals",
+          "get_news",
+          "get_analyst_recommendations",
+          "get_income_statement"
+        ],
+        "ticker": "PLTR",
+        "time_range": "ytd"
+      },
+      "predicted": {
+        "intent": "full_research",
+        "tools": [
+          "get_price_history",
+          "get_fundamentals",
+          "get_news",
+          "get_analyst_recommendations",
+          "get_income_statement"
+        ],
+        "ticker": "PLTR",
+        "time_range": "1mo"
+      },
+      "raw": "{\"intent\": \"full_research\", \"tools\": [\"get_price_history\", \"get_fundamentals\", \"get_news\", \"get_analyst_recommendations\", \"get_income_statement\"], \"ticker\": \"PLTR\", \"time_range\": \"1mo\"}<|im_end|>",
+      "valid_json": true,
+      "tools_match": true,
+      "ticker_match": true,
+      "intent_match": true
+    },
+    {
+      "query": "Show me Bank of America recent price action and headlines",
+      "expected": {
+        "intent": "news_and_price",
+        "tools": [
+          "get_news",
+          "get_price_history"
+        ],
+        "ticker": "BAC",
+        "time_range": "3mo"
+      },
+      "predicted": {
+        "intent": "news_and_price",
+        "tools": [
+          "get_news",
+          "get_price_history"
+        ],
+        "ticker": "BAC",
+        "time_range": "1mo"
+      },
+      "raw": "{\"intent\": \"news_and_price\", \"tools\": [\"get_news\", \"get_price_history\"], \"ticker\": \"BAC\", \"time_range\": \"1mo\"}<|im_end|>",
+      "valid_json": true,
+      "tools_match": true,
+      "ticker_match": true,
+      "intent_match": true
+    },
+    {
+      "query": "Give me a full research report on Bank of America",
+      "expected": {
+        "intent": "full_research",
+        "tools": [
+          "get_price_history",
+          "get_fundamentals",
+          "get_news",
+          "get_analyst_recommendations",
+          "get_income_statement"
+        ],
+        "ticker": "BAC",
+        "time_range": "1y"
+      },
+      "predicted": {
+        "intent": "full_research",
+        "tools": [
+          "get_price_history",
+          "get_fundamentals",
+          "get_news",
+          "get_analyst_recommendations",
+          "get_income_statement"
+        ],
+        "ticker": "BAC",
+        "time_range": "1mo"
+      },
+      "raw": "{\"intent\": \"full_research\", \"tools\": [\"get_price_history\", \"get_fundamentals\", \"get_news\", \"get_analyst_recommendations\", \"get_income_statement\"], \"ticker\": \"BAC\", \"time_range\": \"1mo\"}<|im_end|>",
+      "valid_json": true,
+      "tools_match": true,
+      "ticker_match": true,
+      "intent_match": true
+    },
+    {
+      "query": "How has Costco stock done and what's the valuation?",
+      "expected": {
+        "intent": "price_and_valuation",
+        "tools": [
+          "get_price_history",
+          "get_fundamentals"
+        ],
+        "ticker": "COST",
+        "time_range": "6mo"
+      },
+      "predicted": {
+        "intent": "price_and_valuation",
+        "tools": [
+          "get_price_history",
+          "get_fundamentals"
+        ],
+        "ticker": "COST",
+        "time_range": "1mo"
+      },
+      "raw": "{\"intent\": \"price_and_valuation\", \"tools\": [\"get_price_history\", \"get_fundamentals\"], \"ticker\": \"COST\", \"time_range\": \"1mo\"}<|im_end|>",
+      "valid_json": true,
+      "tools_match": true,
+      "ticker_match": true,
+      "intent_match": true
+    },
+    {
+      "query": "Boeing analyst rating",
+      "expected": {
+        "intent": "analyst_view",
+        "tools": [
+          "get_analyst_recommendations"
+        ],
+        "ticker": "BA",
+        "time_range": "1y"
+      },
+      "predicted": {
+        "intent": "analyst_view",
+        "tools": [
+          "get_analyst_recommendations"
+        ],
+        "ticker": "BA",
+        "time_range": "1y"
+      },
+      "raw": "{\"intent\": \"analyst_view\", \"tools\": [\"get_analyst_recommendations\"], \"ticker\": \"BA\", \"time_range\": \"1y\"}<|im_end|>",
+      "valid_json": true,
+      "tools_match": true,
+      "ticker_match": true,
+      "intent_match": true
+    },
+    {
+      "query": "Comprehensive analysis of XOM",
+      "expected": {
+        "intent": "full_research",
+        "tools": [
+          "get_price_history",
+          "get_fundamentals",
+          "get_news",
+          "get_analyst_recommendations",
+          "get_income_statement"
+        ],
+        "ticker": "XOM",
+        "time_range": "ytd"
+      },
+      "predicted": {
+        "intent": "full_research",
+        "tools": [
+          "get_price_history",
+          "get_fundamentals",
+          "get_news",
+          "get_analyst_recommendations",
+          "get_income_statement"
+        ],
+        "ticker": "XOM",
+        "time_range": "1mo"
+      },
+      "raw": "{\"intent\": \"full_research\", \"tools\": [\"get_price_history\", \"get_fundamentals\", \"get_news\", \"get_analyst_recommendations\", \"get_income_statement\"], \"ticker\": \"XOM\", \"time_range\": \"1mo\"}<|im_end|>",
+      "valid_json": true,
+      "tools_match": true,
+      "ticker_match": true,
+      "intent_match": true
+    },
+    {
+      "query": "BABA news and stock performance",
+      "expected": {
+        "intent": "news_and_price",
+        "tools": [
+          "get_news",
+          "get_price_history"
+        ],
+        "ticker": "BABA",
+        "time_range": "1mo"
+      },
+      "predicted": {
+        "intent": "news_and_price",
+        "tools": [
+          "get_news",
+          "get_price_history"
+        ],
+        "ticker": "BABA",
+        "time_range": "1mo"
+      },
+      "raw": "{\"intent\": \"news_and_price\", \"tools\": [\"get_news\", \"get_price_history\"], \"ticker\": \"BABA\", \"time_range\": \"1mo\"}<|im_end|>",
+      "valid_json": true,
+      "tools_match": true,
+      "ticker_match": true,
+      "intent_match": true
+    },
+    {
+      "query": "What's going on with Tesla?",
+      "expected": {
+        "intent": "news_lookup",
+        "tools": [
+          "get_news"
+        ],
+        "ticker": "TSLA",
+        "time_range": "1y"
+      },
+      "predicted": {
+        "intent": "news_lookup",
+        "tools": [
+          "get_news"
+        ],
+        "ticker": "TSLA",
+        "time_range": "1y"
+      },
+      "raw": "{\"intent\": \"news_lookup\", \"tools\": [\"get_news\"], \"ticker\": \"TSLA\", \"time_range\": \"1y\"}<|im_end|>",
+      "valid_json": true,
+      "tools_match": true,
+      "ticker_match": true,
+      "intent_match": true
+    },
+    {
+      "query": "PLTR earnings report and analyst recommendations",
+      "expected": {
+        "intent": "earnings_and_analyst",
+        "tools": [
+          "get_income_statement",
+          "get_analyst_recommendations"
+        ],
+        "ticker": "PLTR",
+        "time_range": "1y"
+      },
+      "predicted": {
+        "intent": "earnings_and_analyst",
+        "tools": [
+          "get_income_statement",
+          "get_analyst_recommendations"
+        ],
+        "ticker": "PLTR",
+        "time_range": "1y"
+      },
+      "raw": "{\"intent\": \"earnings_and_analyst\", \"tools\": [\"get_income_statement\", \"get_analyst_recommendations\"], \"ticker\": \"PLTR\", \"time_range\": \"1y\"}<|im_end|>",
+      "valid_json": true,
+      "tools_match": true,
+      "ticker_match": true,
+      "intent_match": true
+    },
+    {
+      "query": "Pfizer stock price and fundamentals",
+      "expected": {
+        "intent": "price_and_valuation",
+        "tools": [
+          "get_price_history",
+          "get_fundamentals"
+        ],
+        "ticker": "PFE",
+        "time_range": "1y"
+      },
+      "predicted": {
+        "intent": "price_and_valuation",
+        "tools": [
+          "get_price_history",
+          "get_fundamentals"
+        ],
+        "ticker": "PFE",
+        "time_range": "1mo"
+      },
+      "raw": "{\"intent\": \"price_and_valuation\", \"tools\": [\"get_price_history\", \"get_fundamentals\"], \"ticker\": \"PFE\", \"time_range\": \"1mo\"}<|im_end|>",
+      "valid_json": true,
+      "tools_match": true,
+      "ticker_match": true,
+      "intent_match": true
+    },
+    {
+      "query": "Do a deep dive on Alibaba stock",
+      "expected": {
+        "intent": "full_research",
+        "tools": [
+          "get_price_history",
+          "get_fundamentals",
+          "get_news",
+          "get_analyst_recommendations",
+          "get_income_statement"
+        ],
+        "ticker": "BABA",
+        "time_range": "2y"
+      },
+      "predicted": {
+        "intent": "full_research",
+        "tools": [
+          "get_price_history",
+          "get_fundamentals",
+          "get_news",
+          "get_analyst_recommendations",
+          "get_income_statement"
+        ],
+        "ticker": "BABA",
+        "time_range": "1mo"
+      },
+      "raw": "{\"intent\": \"full_research\", \"tools\": [\"get_price_history\", \"get_fundamentals\", \"get_news\", \"get_analyst_recommendations\", \"get_income_statement\"], \"ticker\": \"BABA\", \"time_range\": \"1mo\"}<|im_end|>",
+      "valid_json": true,
+      "tools_match": true,
+      "ticker_match": true,
+      "intent_match": true
+    },
+    {
+      "query": "Full analysis of Google including price, fundamentals, and news",
+      "expected": {
+        "intent": "full_research",
+        "tools": [
+          "get_price_history",
+          "get_fundamentals",
+          "get_news",
+          "get_analyst_recommendations",
+          "get_income_statement"
+        ],
+        "ticker": "GOOGL",
+        "time_range": "1mo"
+      },
+      "predicted": {
+        "intent": "full_research",
+        "tools": [
+          "get_price_history",
+          "get_fundamentals",
+          "get_news",
+          "get_analyst_recommendations",
+          "get_income_statement"
+        ],
+        "ticker": "GOOGL",
+        "time_range": "1mo"
+      },
+      "raw": "{\"intent\": \"full_research\", \"tools\": [\"get_price_history\", \"get_fundamentals\", \"get_news\", \"get_analyst_recommendations\", \"get_income_statement\"], \"ticker\": \"GOOGL\", \"time_range\": \"1mo\"}<|im_end|>",
+      "valid_json": true,
+      "tools_match": true,
+      "ticker_match": true,
+      "intent_match": true
+    },
+    {
+      "query": "WMT news and stock performance",
+      "expected": {
+        "intent": "news_and_price",
+        "tools": [
+          "get_news",
+          "get_price_history"
+        ],
+        "ticker": "WMT",
+        "time_range": "1mo"
+      },
+      "predicted": {
+        "intent": "news_and_price",
+        "tools": [
+          "get_news",
+          "get_price_history"
+        ],
+        "ticker": "WMT",
+        "time_range": "1y"
+      },
+      "raw": "{\"intent\": \"news_and_price\", \"tools\": [\"get_news\", \"get_price_history\"], \"ticker\": \"WMT\", \"time_range\": \"1y\"}<|im_end|>",
+      "valid_json": true,
+      "tools_match": true,
+      "ticker_match": true,
+      "intent_match": true
+    },
+    {
+      "query": "Get Zoom fundamental data",
+      "expected": {
+        "intent": "valuation",
+        "tools": [
+          "get_fundamentals"
+        ],
+        "ticker": "ZM",
+        "time_range": "1y"
+      },
+      "predicted": {
+        "intent": "valuation",
+        "tools": [
+          "get_fundamentals"
+        ],
+        "ticker": "ZM",
+        "time_range": "1y"
+      },
+      "raw": "{\"intent\": \"valuation\", \"tools\": [\"get_fundamentals\"], \"ticker\": \"ZM\", \"time_range\": \"1y\"}<|im_end|>",
+      "valid_json": true,
+      "tools_match": true,
+      "ticker_match": true,
+      "intent_match": true
+    },
+    {
+      "query": "WMT profit margins",
+      "expected": {
+        "intent": "financial_analysis",
+        "tools": [
+          "get_income_statement"
+        ],
+        "ticker": "WMT",
+        "time_range": "1y"
+      },
+      "predicted": {
+        "intent": "financial_analysis",
+        "tools": [
+          "get_income_statement"
+        ],
+        "ticker": "WMT",
+        "time_range": "1y"
+      },
+      "raw": "{\"intent\": \"financial_analysis\", \"tools\": [\"get_income_statement\"], \"ticker\": \"WMT\", \"time_range\": \"1y\"}<|im_end|>",
+      "valid_json": true,
+      "tools_match": true,
+      "ticker_match": true,
+      "intent_match": true
+    },
+    {
+      "query": "Microsoft price history 6mo",
+      "expected": {
+        "intent": "price_check",
+        "tools": [
+          "get_price_history"
+        ],
+        "ticker": "MSFT",
+        "time_range": "6mo"
+      },
+      "predicted": {
+        "intent": "price_check",
+        "tools": [
+          "get_price_history"
+        ],
+        "ticker": "MSFT",
+        "time_range": "6mo"
+      },
+      "raw": "{\"intent\": \"price_check\", \"tools\": [\"get_price_history\"], \"ticker\": \"MSFT\", \"time_range\": \"6mo\"}<|im_end|>",
+      "valid_json": true,
+      "tools_match": true,
+      "ticker_match": true,
+      "intent_match": true
+    },
+    {
+      "query": "Is NVDA a buy or sell?",
+      "expected": {
+        "intent": "analyst_view",
+        "tools": [
+          "get_analyst_recommendations"
+        ],
+        "ticker": "NVDA",
+        "time_range": "1y"
+      },
+      "predicted": {
+        "intent": "analyst_view",
+        "tools": [
+          "get_analyst_recommendations"
+        ],
+        "ticker": "NVDA",
+        "time_range": "1y"
+      },
+      "raw": "{\"intent\": \"analyst_view\", \"tools\": [\"get_analyst_recommendations\"], \"ticker\": \"NVDA\", \"time_range\": \"1y\"}<|im_end|>",
+      "valid_json": true,
+      "tools_match": true,
+      "ticker_match": true,
+      "intent_match": true
+    },
+    {
+      "query": "Ford price movement and news",
+      "expected": {
+        "intent": "news_and_price",
+        "tools": [
+          "get_news",
+          "get_price_history"
+        ],
+        "ticker": "F",
+        "time_range": "6mo"
+      },
+      "predicted": {
+        "intent": "news_and_price",
+        "tools": [
+          "get_news",
+          "get_price_history"
+        ],
+        "ticker": "F",
+        "time_range": "1mo"
+      },
+      "raw": "{\"intent\": \"news_and_price\", \"tools\": [\"get_news\", \"get_price_history\"], \"ticker\": \"F\", \"time_range\": \"1mo\"}<|im_end|>",
+      "valid_json": true,
+      "tools_match": true,
+      "ticker_match": true,
+      "intent_match": true
+    },
+    {
+      "query": "Any catalysts for Google?",
+      "expected": {
+        "intent": "news_lookup",
+        "tools": [
+          "get_news"
+        ],
+        "ticker": "GOOGL",
+        "time_range": "1y"
+      },
+      "predicted": {
+        "intent": "news_lookup",
+        "tools": [
+          "get_news"
+        ],
+        "ticker": "GOOGL",
+        "time_range": "1y"
+      },
+      "raw": "{\"intent\": \"news_lookup\", \"tools\": [\"get_news\"], \"ticker\": \"GOOGL\", \"time_range\": \"1y\"}<|im_end|>",
+      "valid_json": true,
+      "tools_match": true,
+      "ticker_match": true,
+      "intent_match": true
+    },
+    {
+      "query": "WMT earnings report and analyst recommendations",
+      "expected": {
+        "intent": "earnings_and_analyst",
+        "tools": [
+          "get_income_statement",
+          "get_analyst_recommendations"
+        ],
+        "ticker": "WMT",
+        "time_range": "1y"
+      },
+      "predicted": {
+        "intent": "earnings_and_analyst",
+        "tools": [
+          "get_income_statement",
+          "get_analyst_recommendations"
+        ],
+        "ticker": "WMT",
+        "time_range": "1y"
+      },
+      "raw": "{\"intent\": \"earnings_and_analyst\", \"tools\": [\"get_income_statement\", \"get_analyst_recommendations\"], \"ticker\": \"WMT\", \"time_range\": \"1y\"}<|im_end|>",
+      "valid_json": true,
+      "tools_match": true,
+      "ticker_match": true,
+      "intent_match": true
+    }
+  ]
+}
