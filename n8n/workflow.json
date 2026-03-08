@@ -1,0 +1,169 @@
+{
+  "name": "FinTech Copilot - Investment Research",
+  "nodes": [
+    {
+      "parameters": {
+        "httpMethod": "POST",
+        "path": "research",
+        "responseMode": "responseNode",
+        "options": {}
+      },
+      "id": "webhook-1",
+      "name": "Webhook",
+      "type": "n8n-nodes-base.webhook",
+      "typeVersion": 2,
+      "position": [200, 300]
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "http://127.0.0.1:5001/route",
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={{ JSON.stringify({ query: $json.body.query }) }}",
+        "options": {
+          "timeout": 30000
+        }
+      },
+      "id": "route-1",
+      "name": "Route Query (Fine-tuned Model)",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [420, 300]
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "http://127.0.0.1:5001/research",
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={{ JSON.stringify({ query: $('Webhook').item.json.body.query, ticker: $('Webhook').item.json.body.symbol || $json.ticker, tools: $json.tools, time_range: $('Webhook').item.json.body.time_range || $json.time_range || '6mo', budget: $('Webhook').item.json.body.budget || { max_mcp_calls: 5 } }) }}",
+        "options": {
+          "timeout": 30000
+        }
+      },
+      "id": "research-1",
+      "name": "Run Research Pipeline",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [640, 300]
+    },
+    {
+      "parameters": {
+        "conditions": {
+          "options": {
+            "caseSensitive": true,
+            "leftValue": "",
+            "typeValidation": "loose"
+          },
+          "conditions": [
+            {
+              "id": "condition-1",
+              "leftValue": "={{ $json.budget_used }}",
+              "rightValue": 0,
+              "operator": {
+                "type": "number",
+                "operation": "gt"
+              }
+            }
+          ],
+          "combinator": "and"
+        },
+        "options": {}
+      },
+      "id": "check-1",
+      "name": "Has Memo?",
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 2,
+      "position": [860, 300]
+    },
+    {
+      "parameters": {
+        "respondWith": "json",
+        "responseBody": "={{ JSON.stringify({ status: 'success', scenario: $('Webhook').item.json.body.scenario || 'default', ticker: $('Run Research Pipeline').item.json.ticker, memo: $('Run Research Pipeline').item.json.memo, routing: { intent: $('Route Query (Fine-tuned Model)').item.json.intent, tools: $('Route Query (Fine-tuned Model)').item.json.tools, ticker: $('Route Query (Fine-tuned Model)').item.json.ticker, time_range: $('Route Query (Fine-tuned Model)').item.json.time_range }, budget_used: $('Run Research Pipeline').item.json.budget_used, budget_total: $('Run Research Pipeline').item.json.budget_total, call_log: $('Run Research Pipeline').item.json.call_log, flywheel_jsonl: $('Run Research Pipeline').item.json.flywheel_jsonl }) }}",
+        "options": {}
+      },
+      "id": "respond-success",
+      "name": "Respond Success",
+      "type": "n8n-nodes-base.respondToWebhook",
+      "typeVersion": 1.1,
+      "position": [1080, 200]
+    },
+    {
+      "parameters": {
+        "respondWith": "json",
+        "responseBody": "={{ JSON.stringify({ status: 'error', message: 'Failed to generate research memo', query: $('Webhook').item.json.body.query }) }}",
+        "options": {
+          "responseCode": 500
+        }
+      },
+      "id": "respond-error",
+      "name": "Respond Error",
+      "type": "n8n-nodes-base.respondToWebhook",
+      "typeVersion": 1.1,
+      "position": [1080, 400]
+    }
+  ],
+  "connections": {
+    "Webhook": {
+      "main": [
+        [
+          {
+            "node": "Route Query (Fine-tuned Model)",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Route Query (Fine-tuned Model)": {
+      "main": [
+        [
+          {
+            "node": "Run Research Pipeline",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Run Research Pipeline": {
+      "main": [
+        [
+          {
+            "node": "Has Memo?",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Has Memo?": {
+      "main": [
+        [
+          {
+            "node": "Respond Success",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "Respond Error",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "active": true,
+  "settings": {
+    "executionOrder": "v1"
+  },
+  "tags": [
+    {
+      "name": "fintech-copilot"
+    }
+  ]
+}
