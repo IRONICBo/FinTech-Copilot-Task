@@ -13,8 +13,10 @@ demo/cache/
 # Wandb
 wandb/
 
-# Task specs
+# Task specs & scripts
 task/
+scripts/
+slides/
 
 # LaTeX build artifacts
 *.aux
@@ -30,3 +32,4 @@ task/
 
 # OS
 .DS_Store
+logs/*

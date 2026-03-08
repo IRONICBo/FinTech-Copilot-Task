@@ -1,0 +1,24 @@
+{
+  "model": "Qwen/Qwen2.5-0.5B-Instruct",
+  "model_size": "0.5b",
+  "device": "cuda",
+  "test_samples": 200,
+  "zero_shot": {
+    "valid_json_rate": 1.0,
+    "tool_accuracy": 0.335,
+    "ticker_accuracy": 0.71,
+    "intent_accuracy": 0.0
+  },
+  "fine_tuned": {
+    "valid_json_rate": 1.0,
+    "tool_accuracy": 0.995,
+    "ticker_accuracy": 1.0,
+    "intent_accuracy": 0.995
+  },
+  "improvement": {
+    "valid_json_rate": 0.0,
+    "tool_accuracy": 0.6599999999999999,
+    "ticker_accuracy": 0.29000000000000004,
+    "intent_accuracy": 0.995
+  }
+}
